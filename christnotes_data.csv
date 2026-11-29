@@ -1,0 +1,1201 @@
+resource_id,department,programme,academic_year,semester,subject,resource_type,contributor_id,upload_date
+CN0403,MCA,Master of Computer Applications,Year 2,Semester 4,Web Technologies,PDF Notes,Student_110,2024-01-01
+CN0583,MBA,Master of Business Administration,Year 2,Semester 3,Strategic Management,PPT,Student_043,2024-01-02
+CN0875,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,Question Paper,Student_004,2024-01-02
+CN0325,BCA,Bachelor of Computer Applications,Year 1,Semester 2,C Programming,PPT,Student_120,2024-01-04
+CN1039,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Java Programming,Assignment,Student_083,2024-01-04
+CN0070,BBA,Bachelor of Business Administration,Year 2,Semester 3,Accounting,Question Paper,Student_011,2024-01-05
+CN0494,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,PDF Notes,Student_113,2024-01-05
+CN0410,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,PDF Notes,Student_052,2024-01-05
+CN0387,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Law,PPT,Student_051,2024-01-07
+CN0100,BCom,Bachelor of Commerce,Year 2,Semester 4,Auditing,Assignment,Student_217,2024-01-09
+CN0300,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Mathematics,PDF Notes,Student_014,2024-01-11
+CN0061,BBA,Bachelor of Business Administration,Year 2,Semester 4,Principles of Management,Assignment,Student_108,2024-01-14
+CN0944,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Law,Question Paper,Student_167,2024-01-15
+CN1063,MCA,Master of Computer Applications,Year 3,Semester 5,Web Technologies,Assignment,Student_099,2024-01-16
+CN0487,BCom,Bachelor of Commerce,Year 1,Semester 1,Corporate Accounting,Assignment,Student_135,2024-01-18
+CN0277,BCA,Bachelor of Computer Applications,Year 1,Semester 2,C Programming,PDF Notes,Student_223,2024-01-19
+CN0107,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,Question Paper,Student_221,2024-01-19
+CN0697,MCom,Master of Commerce,Year 2,Semester 4,International Business,PPT,Student_227,2024-01-21
+CN0456,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,PDF Notes,Student_221,2024-01-22
+CN0656,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,Assignment,Student_190,2024-01-22
+CN1182,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,Study Guide,Student_067,2024-01-24
+CN0140,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,PDF Notes,Student_239,2024-01-26
+CN0712,MBA,Master of Business Administration,Year 1,Semester 1,Marketing Management,Assignment,Student_124,2024-01-26
+CN0035,MBA,Master of Business Administration,Year 3,Semester 5,Strategic Management,Question Paper,Student_211,2024-01-27
+CN0858,MCom,Master of Commerce,Year 2,Semester 4,Tax Planning,Question Paper,Student_090,2024-01-27
+CN0524,MCA,Master of Computer Applications,Year 1,Semester 1,Software Engineering,PDF Notes,Student_030,2024-01-28
+CN0762,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,PPT,Student_004,2024-01-31
+CN1129,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Economics,Assignment,Student_250,2024-01-31
+CN0701,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,Study Guide,Student_201,2024-02-01
+CN0866,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,Assignment,Student_221,2024-02-02
+CN1185,BSc,Bachelor of Science,Year 2,Semester 4,Data Analytics,Question Paper,Student_146,2024-02-02
+CN0606,BBA,Bachelor of Business Administration,Year 2,Semester 4,Entrepreneurship,Question Paper,Student_072,2024-02-03
+CN0434,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PPT,Student_084,2024-02-06
+CN1120,BA,Bachelor of Arts,Year 2,Semester 4,English Literature,PDF Notes,Student_066,2024-02-07
+CN0392,MBA,Master of Business Administration,Year 3,Semester 5,Business Communication,PPT,Student_181,2024-02-08
+CN0394,MBA,Master of Business Administration,Year 1,Semester 1,Strategic Management,Assignment,Student_204,2024-02-09
+CN1156,MBA,Master of Business Administration,Year 1,Semester 2,Business Analytics,Study Guide,Student_205,2024-02-09
+CN0586,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,PDF Notes,Student_108,2024-02-11
+CN0504,BSc,Bachelor of Science,Year 2,Semester 3,Data Analytics,PPT,Student_175,2024-02-12
+CN0160,BCom,Bachelor of Commerce,Year 3,Semester 6,Corporate Accounting,Assignment,Student_187,2024-02-12
+CN0097,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,PPT,Student_219,2024-02-13
+CN0497,BA,Bachelor of Arts,Year 1,Semester 2,English Literature,Assignment,Student_143,2024-02-15
+CN1164,BA,Bachelor of Arts,Year 1,Semester 2,Research Methods,Assignment,Student_211,2024-02-16
+CN1053,BBA,Bachelor of Business Administration,Year 2,Semester 3,Accounting,Assignment,Student_035,2024-02-16
+CN0925,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Question Paper,Student_166,2024-02-16
+CN0187,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,Study Guide,Student_206,2024-02-16
+CN0027,BSc,Bachelor of Science,Year 1,Semester 2,Statistics,Study Guide,Student_038,2024-02-17
+CN1022,BBA,Bachelor of Business Administration,Year 1,Semester 1,Organisational Behaviour,PPT,Student_121,2024-02-18
+CN0895,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,PDF Notes,Student_053,2024-02-18
+CN0797,MCA,Master of Computer Applications,Year 3,Semester 5,Python Programming,Question Paper,Student_060,2024-02-19
+CN0044,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Economics,Question Paper,Student_224,2024-02-22
+CN0129,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,PDF Notes,Student_086,2024-02-23
+CN0805,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Economics,PPT,Student_130,2024-02-24
+CN0659,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Data Structures,PDF Notes,Student_002,2024-02-26
+CN1194,BA,Bachelor of Arts,Year 1,Semester 1,Introduction to Psychology,Assignment,Student_110,2024-02-26
+CN0492,MCA,Master of Computer Applications,Year 1,Semester 2,Machine Learning,Question Paper,Student_240,2024-02-27
+CN1069,BBA,Bachelor of Business Administration,Year 3,Semester 5,Organisational Behaviour,PPT,Student_130,2024-02-27
+CN0863,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,Assignment,Student_116,2024-02-28
+CN0775,MBA,Master of Business Administration,Year 2,Semester 4,Operations Management,Assignment,Student_056,2024-03-01
+CN0501,MBA,Master of Business Administration,Year 1,Semester 2,Financial Management,PDF Notes,Student_195,2024-03-01
+CN0385,BCom,Bachelor of Commerce,Year 2,Semester 4,Auditing,Question Paper,Student_208,2024-03-03
+CN0386,MBA,Master of Business Administration,Year 3,Semester 6,Strategic Management,PPT,Student_147,2024-03-03
+CN0748,MBA,Master of Business Administration,Year 1,Semester 2,Operations Management,PDF Notes,Student_152,2024-03-04
+CN0127,MCA,Master of Computer Applications,Year 2,Semester 3,Web Technologies,Study Guide,Student_044,2024-03-05
+CN1046,BCom,Bachelor of Commerce,Year 2,Semester 4,Corporate Accounting,Question Paper,Student_056,2024-03-05
+CN0948,BBA,Bachelor of Business Administration,Year 1,Semester 2,Principles of Management,Question Paper,Student_246,2024-03-05
+CN1115,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,Assignment,Student_221,2024-03-06
+CN1123,BSc,Bachelor of Science,Year 2,Semester 4,Chemistry,Assignment,Student_133,2024-03-07
+CN0481,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Database Systems,PDF Notes,Student_038,2024-03-09
+CN0877,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Database Systems,PDF Notes,Student_058,2024-03-09
+CN1026,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Java Programming,Assignment,Student_082,2024-03-13
+CN0371,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_002,2024-03-14
+CN0242,BBA,Bachelor of Business Administration,Year 2,Semester 3,Principles of Management,Assignment,Student_146,2024-03-15
+CN0315,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,Assignment,Student_036,2024-03-16
+CN0984,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,Question Paper,Student_022,2024-03-20
+CN1072,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,Question Paper,Student_179,2024-03-20
+CN0725,MCA,Master of Computer Applications,Year 2,Semester 4,Web Technologies,Assignment,Student_237,2024-03-21
+CN0708,BA,Bachelor of Arts,Year 2,Semester 3,Research Methods,Question Paper,Student_011,2024-03-21
+CN0283,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Law,PDF Notes,Student_189,2024-03-23
+CN0658,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Question Paper,Student_104,2024-03-23
+CN0309,BSc,Bachelor of Science,Year 2,Semester 4,Scientific Computing,Question Paper,Student_235,2024-03-24
+CN0528,BSc,Bachelor of Science,Year 1,Semester 1,Chemistry,PDF Notes,Student_061,2024-03-25
+CN0941,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Law,PDF Notes,Student_039,2024-03-25
+CN1152,BSc,Bachelor of Science,Year 2,Semester 3,Data Analytics,Question Paper,Student_053,2024-03-25
+CN0587,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,Question Paper,Student_039,2024-03-26
+CN0368,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Study Guide,Student_083,2024-03-26
+CN0612,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,PDF Notes,Student_222,2024-03-27
+CN0738,BA,Bachelor of Arts,Year 1,Semester 1,Media Studies,PPT,Student_161,2024-03-29
+CN0603,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,Question Paper,Student_040,2024-04-02
+CN0069,BA,Bachelor of Arts,Year 1,Semester 2,Political Science,Study Guide,Student_178,2024-04-03
+CN1025,BA,Bachelor of Arts,Year 3,Semester 5,Political Science,PPT,Student_004,2024-04-04
+CN0412,MBA,Master of Business Administration,Year 3,Semester 5,Marketing Management,Study Guide,Student_143,2024-04-04
+CN0520,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Question Paper,Student_008,2024-04-05
+CN0457,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,Question Paper,Student_024,2024-04-05
+CN1167,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,Assignment,Student_185,2024-04-06
+CN0064,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Mathematics,PDF Notes,Student_062,2024-04-06
+CN1082,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,Study Guide,Student_093,2024-04-06
+CN0086,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,PDF Notes,Student_227,2024-04-06
+CN0531,MCom,Master of Commerce,Year 1,Semester 1,Corporate Finance,PPT,Student_075,2024-04-08
+CN0491,BA,Bachelor of Arts,Year 3,Semester 5,Research Methods,PDF Notes,Student_098,2024-04-08
+CN0527,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,PDF Notes,Student_213,2024-04-08
+CN0571,MCA,Master of Computer Applications,Year 1,Semester 1,Machine Learning,PDF Notes,Student_165,2024-04-09
+CN1041,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,PDF Notes,Student_212,2024-04-09
+CN0816,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,PDF Notes,Student_001,2024-04-09
+CN0133,BBA,Bachelor of Business Administration,Year 1,Semester 2,Entrepreneurship,PPT,Student_041,2024-04-09
+CN0029,BCom,Bachelor of Commerce,Year 1,Semester 2,Auditing,PDF Notes,Student_002,2024-04-10
+CN0286,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Assignment,Student_193,2024-04-11
+CN1071,MCA,Master of Computer Applications,Year 2,Semester 4,Computer Networks,Assignment,Student_114,2024-04-11
+CN1099,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,Question Paper,Student_214,2024-04-11
+CN0651,MBA,Master of Business Administration,Year 3,Semester 6,Business Analytics,Question Paper,Student_148,2024-04-11
+CN0080,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PDF Notes,Student_084,2024-04-14
+CN0025,MCom,Master of Commerce,Year 3,Semester 5,Corporate Finance,PPT,Student_078,2024-04-14
+CN0114,MCA,Master of Computer Applications,Year 3,Semester 6,Operating Systems,PPT,Student_017,2024-04-14
+CN0767,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,PDF Notes,Student_187,2024-04-16
+CN0628,BSc,Bachelor of Science,Year 1,Semester 1,Data Analytics,PDF Notes,Student_233,2024-04-17
+CN0331,BCom,Bachelor of Commerce,Year 1,Semester 1,Cost Accounting,PDF Notes,Student_214,2024-04-17
+CN0591,BSc,Bachelor of Science,Year 2,Semester 3,Data Analytics,Study Guide,Student_190,2024-04-17
+CN0540,MBA,Master of Business Administration,Year 2,Semester 4,Business Analytics,PDF Notes,Student_136,2024-04-17
+CN0469,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,Assignment,Student_229,2024-04-17
+CN0538,MCA,Master of Computer Applications,Year 3,Semester 6,Data Structures,Question Paper,Student_213,2024-04-17
+CN0669,MCA,Master of Computer Applications,Year 3,Semester 5,Software Engineering,PDF Notes,Student_084,2024-04-18
+CN0251,MBA,Master of Business Administration,Year 2,Semester 4,Strategic Management,Study Guide,Student_015,2024-04-18
+CN0686,BA,Bachelor of Arts,Year 3,Semester 6,Media Studies,PDF Notes,Student_219,2024-04-18
+CN1166,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Database Systems,Question Paper,Student_195,2024-04-19
+CN0198,MCA,Master of Computer Applications,Year 2,Semester 4,Data Structures,Study Guide,Student_205,2024-04-19
+CN0646,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Java Programming,Question Paper,Student_102,2024-04-20
+CN0252,BCA,Bachelor of Computer Applications,Year 2,Semester 4,C Programming,PDF Notes,Student_231,2024-04-20
+CN0980,MCA,Master of Computer Applications,Year 1,Semester 2,Web Technologies,PDF Notes,Student_123,2024-04-21
+CN0422,BSc,Bachelor of Science,Year 2,Semester 3,Statistics,PPT,Student_229,2024-04-21
+CN0915,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,Question Paper,Student_193,2024-04-22
+CN0399,MCA,Master of Computer Applications,Year 1,Semester 1,Python Programming,PDF Notes,Student_138,2024-04-22
+CN0372,MCA,Master of Computer Applications,Year 3,Semester 6,Software Engineering,Assignment,Student_015,2024-04-22
+CN0120,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_234,2024-04-23
+CN0873,BCom,Bachelor of Commerce,Year 3,Semester 5,Financial Accounting,Assignment,Student_183,2024-04-23
+CN1163,MCom,Master of Commerce,Year 3,Semester 5,Research Methodology,Assignment,Student_043,2024-04-23
+CN0581,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,Question Paper,Student_144,2024-04-24
+CN0279,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,PDF Notes,Student_008,2024-04-24
+CN0961,MCA,Master of Computer Applications,Year 2,Semester 4,Software Engineering,Question Paper,Student_061,2024-04-25
+CN0239,BA,Bachelor of Arts,Year 1,Semester 2,Media Studies,PDF Notes,Student_071,2024-04-27
+CN0117,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PDF Notes,Student_128,2024-04-28
+CN0627,BSc,Bachelor of Science,Year 2,Semester 4,Data Analytics,Study Guide,Student_018,2024-04-28
+CN0668,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Database Systems,PDF Notes,Student_021,2024-04-30
+CN0470,BSc,Bachelor of Science,Year 2,Semester 3,Scientific Computing,PDF Notes,Student_065,2024-04-30
+CN0095,MCom,Master of Commerce,Year 3,Semester 5,Financial Markets,PPT,Student_163,2024-05-01
+CN0972,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,Study Guide,Student_039,2024-05-01
+CN0699,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PPT,Student_072,2024-05-01
+CN0862,BSc,Bachelor of Science,Year 1,Semester 2,Data Analytics,Question Paper,Student_158,2024-05-02
+CN0477,BCom,Bachelor of Commerce,Year 2,Semester 3,Financial Accounting,Assignment,Student_065,2024-05-02
+CN0920,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Law,PDF Notes,Student_044,2024-05-02
+CN1080,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Mathematics,PDF Notes,Student_105,2024-05-02
+CN0009,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,Question Paper,Student_164,2024-05-03
+CN0013,BCom,Bachelor of Commerce,Year 1,Semester 1,Auditing,Question Paper,Student_023,2024-05-03
+CN0151,BBA,Bachelor of Business Administration,Year 2,Semester 4,Accounting,PPT,Student_239,2024-05-05
+CN0853,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,PDF Notes,Student_109,2024-05-06
+CN0024,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,Question Paper,Student_071,2024-05-06
+CN0506,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,PDF Notes,Student_049,2024-05-07
+CN0967,MCA,Master of Computer Applications,Year 2,Semester 3,Computer Networks,PDF Notes,Student_243,2024-05-08
+CN0560,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Law,Assignment,Student_184,2024-05-08
+CN0339,BA,Bachelor of Arts,Year 1,Semester 2,English Literature,PDF Notes,Student_192,2024-05-09
+CN1005,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,PDF Notes,Student_176,2024-05-09
+CN0264,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,Question Paper,Student_196,2024-05-09
+CN0409,BCom,Bachelor of Commerce,Year 3,Semester 6,Income Tax,PDF Notes,Student_072,2024-05-09
+CN0826,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_141,2024-05-09
+CN0804,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,Question Paper,Student_211,2024-05-09
+CN0959,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,PDF Notes,Student_131,2024-05-10
+CN1088,MBA,Master of Business Administration,Year 1,Semester 1,Marketing Management,PDF Notes,Student_217,2024-05-11
+CN1012,BCom,Bachelor of Commerce,Year 3,Semester 5,Cost Accounting,PDF Notes,Student_030,2024-05-11
+CN1145,BBA,Bachelor of Business Administration,Year 2,Semester 4,Marketing,Study Guide,Student_225,2024-05-11
+CN0068,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Assignment,Student_138,2024-05-12
+CN0194,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_147,2024-05-12
+CN0298,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Law,PPT,Student_213,2024-05-13
+CN0557,BSc,Bachelor of Science,Year 2,Semester 4,Chemistry,Assignment,Student_132,2024-05-14
+CN0720,MBA,Master of Business Administration,Year 1,Semester 2,Operations Management,PDF Notes,Student_182,2024-05-14
+CN0735,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,Study Guide,Student_249,2024-05-14
+CN0290,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Networks,Assignment,Student_108,2024-05-16
+CN0570,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Networks,PDF Notes,Student_111,2024-05-18
+CN0637,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,PDF Notes,Student_246,2024-05-18
+CN0695,MBA,Master of Business Administration,Year 2,Semester 3,Business Analytics,PPT,Student_062,2024-05-19
+CN0962,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,PPT,Student_152,2024-05-20
+CN0634,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,PDF Notes,Student_046,2024-05-20
+CN0951,BSc,Bachelor of Science,Year 3,Semester 6,Scientific Computing,Assignment,Student_027,2024-05-21
+CN0435,MCA,Master of Computer Applications,Year 2,Semester 4,Python Programming,PDF Notes,Student_054,2024-05-21
+CN0263,BA,Bachelor of Arts,Year 3,Semester 5,Sociology,PDF Notes,Student_217,2024-05-21
+CN0630,MCA,Master of Computer Applications,Year 2,Semester 4,Machine Learning,PDF Notes,Student_014,2024-05-22
+CN0632,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Java Programming,Study Guide,Student_117,2024-05-22
+CN0020,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,Question Paper,Student_112,2024-05-23
+CN0207,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Computer Networks,Question Paper,Student_171,2024-05-23
+CN0842,BCom,Bachelor of Commerce,Year 3,Semester 5,Financial Accounting,Study Guide,Student_151,2024-05-23
+CN0641,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Web Development,PPT,Student_131,2024-05-23
+CN0739,MBA,Master of Business Administration,Year 3,Semester 6,Business Communication,PDF Notes,Student_009,2024-05-24
+CN0856,MBA,Master of Business Administration,Year 2,Semester 3,Operations Management,PDF Notes,Student_012,2024-05-24
+CN1169,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,Question Paper,Student_227,2024-05-24
+CN1043,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PDF Notes,Student_076,2024-05-24
+CN0354,BCom,Bachelor of Commerce,Year 3,Semester 5,Business Mathematics,PPT,Student_218,2024-05-25
+CN0105,MBA,Master of Business Administration,Year 1,Semester 2,Strategic Management,Study Guide,Student_214,2024-05-25
+CN0942,BCom,Bachelor of Commerce,Year 2,Semester 3,Corporate Accounting,Assignment,Student_072,2024-05-26
+CN1007,MBA,Master of Business Administration,Year 2,Semester 3,Business Communication,Assignment,Student_218,2024-05-26
+CN0935,MBA,Master of Business Administration,Year 1,Semester 1,Business Analytics,Question Paper,Student_187,2024-05-27
+CN0623,BBA,Bachelor of Business Administration,Year 3,Semester 5,Accounting,Question Paper,Student_198,2024-05-27
+CN0303,MCA,Master of Computer Applications,Year 2,Semester 3,Machine Learning,Study Guide,Student_182,2024-05-29
+CN1114,BCA,Bachelor of Computer Applications,Year 3,Semester 6,C Programming,PPT,Student_111,2024-05-29
+CN1054,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,Assignment,Student_222,2024-05-30
+CN1162,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Data Structures,Question Paper,Student_144,2024-05-30
+CN0480,BBA,Bachelor of Business Administration,Year 1,Semester 1,Accounting,Assignment,Student_002,2024-05-30
+CN0085,BA,Bachelor of Arts,Year 3,Semester 6,Political Science,PPT,Student_083,2024-05-30
+CN0154,BBA,Bachelor of Business Administration,Year 3,Semester 5,Business Statistics,PPT,Student_205,2024-05-31
+CN1008,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,PDF Notes,Student_033,2024-06-01
+CN0083,MCom,Master of Commerce,Year 2,Semester 3,Research Methodology,Question Paper,Student_177,2024-06-02
+CN0510,MCom,Master of Commerce,Year 2,Semester 4,International Business,PDF Notes,Student_153,2024-06-04
+CN1128,MCA,Master of Computer Applications,Year 2,Semester 4,Web Technologies,Question Paper,Student_085,2024-06-05
+CN0241,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Java Programming,PDF Notes,Student_096,2024-06-05
+CN0590,BCom,Bachelor of Commerce,Year 3,Semester 6,Cost Accounting,Assignment,Student_108,2024-06-07
+CN0996,BA,Bachelor of Arts,Year 3,Semester 6,Introduction to Psychology,PPT,Student_017,2024-06-11
+CN1017,MCom,Master of Commerce,Year 1,Semester 1,Financial Markets,PPT,Student_003,2024-06-11
+CN0310,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Database Systems,PDF Notes,Student_176,2024-06-12
+CN0282,MCom,Master of Commerce,Year 1,Semester 1,Corporate Finance,Assignment,Student_173,2024-06-12
+CN0182,BA,Bachelor of Arts,Year 1,Semester 1,Introduction to Psychology,PDF Notes,Student_128,2024-06-12
+CN0906,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Mathematics,Question Paper,Student_241,2024-06-14
+CN0950,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Assignment,Student_176,2024-06-15
+CN1161,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,Question Paper,Student_030,2024-06-16
+CN0073,BCom,Bachelor of Commerce,Year 3,Semester 6,Corporate Accounting,PPT,Student_038,2024-06-16
+CN0930,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,PDF Notes,Student_030,2024-06-17
+CN0595,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,PDF Notes,Student_188,2024-06-17
+CN0629,MCA,Master of Computer Applications,Year 2,Semester 4,Database Management Systems,PDF Notes,Student_158,2024-06-17
+CN0894,MBA,Master of Business Administration,Year 2,Semester 4,Operations Management,PPT,Student_034,2024-06-17
+CN0393,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,PPT,Student_094,2024-06-19
+CN0779,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,Assignment,Student_166,2024-06-20
+CN0258,BCom,Bachelor of Commerce,Year 3,Semester 6,Auditing,Study Guide,Student_103,2024-06-24
+CN0822,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,Study Guide,Student_169,2024-06-24
+CN0900,MCA,Master of Computer Applications,Year 3,Semester 6,Data Structures,PDF Notes,Student_188,2024-06-24
+CN0428,BSc,Bachelor of Science,Year 3,Semester 5,Scientific Computing,PDF Notes,Student_236,2024-06-25
+CN0647,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,Question Paper,Student_093,2024-06-26
+CN0745,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,Assignment,Student_116,2024-06-26
+CN0054,BBA,Bachelor of Business Administration,Year 2,Semester 3,Principles of Management,Question Paper,Student_043,2024-06-27
+CN1093,BBA,Bachelor of Business Administration,Year 1,Semester 1,Marketing,Study Guide,Student_028,2024-06-28
+CN0464,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Question Paper,Student_148,2024-06-28
+CN0278,BBA,Bachelor of Business Administration,Year 3,Semester 5,Principles of Management,PDF Notes,Student_226,2024-06-29
+CN0693,MCA,Master of Computer Applications,Year 2,Semester 3,Computer Networks,PDF Notes,Student_182,2024-06-29
+CN1155,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,Study Guide,Student_006,2024-07-02
+CN0960,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,PDF Notes,Student_009,2024-07-03
+CN0879,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Networks,PDF Notes,Student_155,2024-07-04
+CN0299,MBA,Master of Business Administration,Year 2,Semester 4,Marketing Management,PDF Notes,Student_006,2024-07-06
+CN0835,BBA,Bachelor of Business Administration,Year 2,Semester 4,Entrepreneurship,Study Guide,Student_082,2024-07-07
+CN0519,BCom,Bachelor of Commerce,Year 2,Semester 4,Cost Accounting,PDF Notes,Student_121,2024-07-09
+CN0696,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Database Systems,PDF Notes,Student_212,2024-07-10
+CN0728,BSc,Bachelor of Science,Year 1,Semester 1,Statistics,PPT,Student_114,2024-07-12
+CN0908,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Mathematics,Study Guide,Student_013,2024-07-13
+CN0588,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Computer Networks,Assignment,Student_190,2024-07-14
+CN0998,MCA,Master of Computer Applications,Year 2,Semester 3,Web Technologies,Question Paper,Student_066,2024-07-14
+CN1065,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,Assignment,Student_005,2024-07-17
+CN0782,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Law,PDF Notes,Student_062,2024-07-18
+CN0790,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,PDF Notes,Student_114,2024-07-20
+CN0260,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,Assignment,Student_200,2024-07-23
+CN0472,BSc,Bachelor of Science,Year 2,Semester 4,Scientific Computing,Question Paper,Student_164,2024-07-25
+CN1009,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,Assignment,Student_034,2024-07-29
+CN0065,MCA,Master of Computer Applications,Year 2,Semester 4,Data Structures,Question Paper,Student_228,2024-07-29
+CN0222,MCA,Master of Computer Applications,Year 3,Semester 5,Computer Networks,Question Paper,Student_024,2024-07-31
+CN0329,BSc,Bachelor of Science,Year 1,Semester 1,Statistics,PDF Notes,Student_008,2024-07-31
+CN0736,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,PDF Notes,Student_212,2024-08-01
+CN1190,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,PPT,Student_068,2024-08-01
+CN0446,MCA,Master of Computer Applications,Year 1,Semester 1,Machine Learning,PDF Notes,Student_219,2024-08-01
+CN0051,MBA,Master of Business Administration,Year 2,Semester 3,Operations Management,Assignment,Student_230,2024-08-03
+CN0682,BSc,Bachelor of Science,Year 1,Semester 1,Physics,PDF Notes,Student_032,2024-08-03
+CN0574,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Law,PDF Notes,Student_169,2024-08-08
+CN0271,BA,Bachelor of Arts,Year 2,Semester 3,Media Studies,Question Paper,Student_085,2024-08-08
+CN0823,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,PDF Notes,Student_136,2024-08-09
+CN0483,MCom,Master of Commerce,Year 2,Semester 3,Research Methodology,Question Paper,Student_244,2024-08-11
+CN0940,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Web Development,PDF Notes,Student_161,2024-08-12
+CN0205,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,Assignment,Student_134,2024-08-16
+CN0210,MCA,Master of Computer Applications,Year 2,Semester 4,Operating Systems,Study Guide,Student_135,2024-08-16
+CN0011,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,Assignment,Student_009,2024-08-16
+CN0173,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Economics,Assignment,Student_143,2024-08-20
+CN0851,MBA,Master of Business Administration,Year 3,Semester 5,Business Communication,Assignment,Student_239,2024-08-20
+CN0312,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Web Development,Study Guide,Student_131,2024-08-21
+CN1113,MBA,Master of Business Administration,Year 3,Semester 5,Business Analytics,PPT,Student_010,2024-08-23
+CN0929,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,Study Guide,Student_090,2024-08-25
+CN0443,BA,Bachelor of Arts,Year 2,Semester 3,Media Studies,Question Paper,Student_248,2024-08-26
+CN0789,BA,Bachelor of Arts,Year 3,Semester 6,Media Studies,PDF Notes,Student_062,2024-08-26
+CN0800,MCA,Master of Computer Applications,Year 3,Semester 6,Web Technologies,Question Paper,Student_193,2024-08-27
+CN0076,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,Question Paper,Student_148,2024-08-27
+CN0337,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,Study Guide,Student_051,2024-08-28
+CN0616,BCom,Bachelor of Commerce,Year 3,Semester 5,Business Mathematics,Assignment,Student_010,2024-08-29
+CN0700,MCA,Master of Computer Applications,Year 2,Semester 3,Database Management Systems,PPT,Student_136,2024-08-30
+CN0301,BA,Bachelor of Arts,Year 2,Semester 3,Introduction to Psychology,PDF Notes,Student_112,2024-08-31
+CN0922,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,PPT,Student_025,2024-09-02
+CN0541,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,Assignment,Student_179,2024-09-03
+CN0421,BA,Bachelor of Arts,Year 1,Semester 2,Introduction to Psychology,PPT,Student_204,2024-09-05
+CN0717,BCom,Bachelor of Commerce,Year 2,Semester 4,Cost Accounting,Assignment,Student_160,2024-09-06
+CN0479,MCA,Master of Computer Applications,Year 1,Semester 1,Machine Learning,Assignment,Student_149,2024-09-06
+CN0596,MBA,Master of Business Administration,Year 3,Semester 5,Financial Management,PDF Notes,Student_042,2024-09-08
+CN0383,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_213,2024-09-08
+CN0986,BSc,Bachelor of Science,Year 2,Semester 4,Data Analytics,PDF Notes,Student_095,2024-09-10
+CN0208,MCA,Master of Computer Applications,Year 3,Semester 6,Database Management Systems,PDF Notes,Student_125,2024-09-11
+CN1148,BA,Bachelor of Arts,Year 1,Semester 2,Research Methods,Assignment,Student_021,2024-09-11
+CN0172,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,PDF Notes,Student_077,2024-09-12
+CN0244,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Java Programming,PDF Notes,Student_046,2024-09-13
+CN0110,BCom,Bachelor of Commerce,Year 1,Semester 2,Income Tax,PDF Notes,Student_087,2024-09-13
+CN0884,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Statistics,PPT,Student_159,2024-09-14
+CN0785,MBA,Master of Business Administration,Year 3,Semester 6,Financial Management,Question Paper,Student_056,2024-09-15
+CN0786,MCA,Master of Computer Applications,Year 2,Semester 4,Data Structures,PDF Notes,Student_003,2024-09-16
+CN0573,MBA,Master of Business Administration,Year 2,Semester 4,Financial Management,Assignment,Student_070,2024-09-17
+CN0799,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,PDF Notes,Student_203,2024-09-18
+CN0580,MBA,Master of Business Administration,Year 3,Semester 6,Strategic Management,PPT,Student_170,2024-09-18
+CN1032,BCom,Bachelor of Commerce,Year 3,Semester 5,Cost Accounting,PPT,Student_167,2024-09-19
+CN0072,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Mathematics,Question Paper,Student_237,2024-09-20
+CN0840,MBA,Master of Business Administration,Year 1,Semester 2,Financial Management,Question Paper,Student_174,2024-09-23
+CN1027,MCom,Master of Commerce,Year 3,Semester 5,Corporate Finance,Question Paper,Student_012,2024-09-23
+CN0781,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,PDF Notes,Student_196,2024-09-23
+CN0662,BSc,Bachelor of Science,Year 3,Semester 6,Statistics,Question Paper,Student_074,2024-09-26
+CN1106,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,PDF Notes,Student_001,2024-09-26
+CN0401,BA,Bachelor of Arts,Year 3,Semester 6,Introduction to Psychology,Question Paper,Student_158,2024-09-28
+CN0471,MBA,Master of Business Administration,Year 1,Semester 2,Financial Management,PDF Notes,Student_118,2024-09-28
+CN0566,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Computer Fundamentals,PDF Notes,Student_012,2024-09-29
+CN0505,BBA,Bachelor of Business Administration,Year 3,Semester 6,Principles of Management,PDF Notes,Student_007,2024-09-30
+CN1078,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,PPT,Student_229,2024-09-30
+CN0347,MCA,Master of Computer Applications,Year 2,Semester 4,Database Management Systems,Assignment,Student_015,2024-10-03
+CN0843,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,PDF Notes,Student_186,2024-10-05
+CN0977,BCom,Bachelor of Commerce,Year 2,Semester 3,Corporate Accounting,Question Paper,Student_012,2024-10-06
+CN0970,MCA,Master of Computer Applications,Year 2,Semester 3,Web Technologies,Assignment,Student_154,2024-10-09
+CN1151,MCA,Master of Computer Applications,Year 1,Semester 1,Computer Networks,PDF Notes,Student_135,2024-10-10
+CN1044,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,PDF Notes,Student_063,2024-10-10
+CN1020,BCom,Bachelor of Commerce,Year 2,Semester 4,Corporate Accounting,Assignment,Student_090,2024-10-10
+CN1176,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,Study Guide,Student_105,2024-10-11
+CN0323,MBA,Master of Business Administration,Year 2,Semester 4,Business Communication,PDF Notes,Student_233,2024-10-13
+CN1109,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Database Systems,Question Paper,Student_150,2024-10-15
+CN0415,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,PDF Notes,Student_095,2024-10-15
+CN0754,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,Question Paper,Student_185,2024-10-16
+CN0733,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,PDF Notes,Student_134,2024-10-17
+CN0511,MBA,Master of Business Administration,Year 1,Semester 2,Marketing Management,Assignment,Student_073,2024-10-18
+CN0039,BCA,Bachelor of Computer Applications,Year 3,Semester 6,C Programming,PDF Notes,Student_114,2024-10-18
+CN1180,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,Study Guide,Student_133,2024-10-18
+CN0261,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,PPT,Student_034,2024-10-20
+CN0445,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,Question Paper,Student_062,2024-10-21
+CN0093,BBA,Bachelor of Business Administration,Year 1,Semester 1,Marketing,Question Paper,Student_179,2024-10-22
+CN1070,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Economics,Question Paper,Student_096,2024-10-22
+CN0605,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,Assignment,Student_159,2024-10-24
+CN0645,MCA,Master of Computer Applications,Year 2,Semester 4,Computer Networks,Study Guide,Student_221,2024-10-26
+CN0166,MBA,Master of Business Administration,Year 1,Semester 1,Marketing Management,Study Guide,Student_186,2024-10-28
+CN0063,BSc,Bachelor of Science,Year 3,Semester 6,Mathematics,PDF Notes,Student_167,2024-10-28
+CN0373,MBA,Master of Business Administration,Year 1,Semester 2,Business Analytics,PPT,Student_199,2024-10-29
+CN1018,MCom,Master of Commerce,Year 1,Semester 1,International Business,PDF Notes,Student_067,2024-10-29
+CN1075,MCom,Master of Commerce,Year 1,Semester 2,Research Methodology,PDF Notes,Student_182,2024-10-30
+CN0559,MCA,Master of Computer Applications,Year 3,Semester 6,Python Programming,PDF Notes,Student_119,2024-11-01
+CN0175,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Question Paper,Student_106,2024-11-01
+CN0968,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,Question Paper,Student_074,2024-11-01
+CN0197,MBA,Master of Business Administration,Year 3,Semester 5,Operations Management,Question Paper,Student_029,2024-11-02
+CN0666,MCA,Master of Computer Applications,Year 3,Semester 6,Computer Networks,PDF Notes,Student_202,2024-11-02
+CN0441,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,PDF Notes,Student_160,2024-11-03
+CN0829,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,PDF Notes,Student_077,2024-11-03
+CN0969,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,PDF Notes,Student_112,2024-11-04
+CN0768,MBA,Master of Business Administration,Year 2,Semester 3,Business Communication,PPT,Student_238,2024-11-04
+CN0806,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Web Development,Assignment,Student_209,2024-11-04
+CN0876,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Statistics,Question Paper,Student_192,2024-11-04
+CN1010,MCom,Master of Commerce,Year 2,Semester 3,Research Methodology,PDF Notes,Student_021,2024-11-05
+CN0910,MCA,Master of Computer Applications,Year 2,Semester 3,Computer Networks,Assignment,Student_228,2024-11-06
+CN0144,BSc,Bachelor of Science,Year 3,Semester 6,Scientific Computing,PDF Notes,Student_139,2024-11-06
+CN0649,MCA,Master of Computer Applications,Year 2,Semester 3,Operating Systems,PDF Notes,Student_054,2024-11-06
+CN0568,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Fundamentals,PDF Notes,Student_058,2024-11-07
+CN0041,MCom,Master of Commerce,Year 1,Semester 1,Corporate Finance,PDF Notes,Student_114,2024-11-07
+CN1124,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Data Structures,PDF Notes,Student_163,2024-11-07
+CN1095,BCom,Bachelor of Commerce,Year 3,Semester 6,Income Tax,PPT,Student_178,2024-11-07
+CN0794,MBA,Master of Business Administration,Year 1,Semester 2,Operations Management,PPT,Student_197,2024-11-07
+CN0625,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Database Systems,PDF Notes,Student_153,2024-11-08
+CN0565,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Data Structures,PPT,Student_071,2024-11-08
+CN0012,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,Question Paper,Student_127,2024-11-08
+CN0284,BCom,Bachelor of Commerce,Year 3,Semester 5,Corporate Accounting,PDF Notes,Student_085,2024-11-09
+CN1064,BBA,Bachelor of Business Administration,Year 1,Semester 1,Marketing,Question Paper,Student_025,2024-11-09
+CN0030,MBA,Master of Business Administration,Year 1,Semester 1,Strategic Management,Assignment,Student_150,2024-11-09
+CN0378,MCA,Master of Computer Applications,Year 1,Semester 1,Computer Networks,PDF Notes,Student_191,2024-11-10
+CN0847,BCom,Bachelor of Commerce,Year 3,Semester 6,Income Tax,PPT,Student_233,2024-11-10
+CN0177,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,Question Paper,Student_061,2024-11-11
+CN0517,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Economics,PDF Notes,Student_016,2024-11-12
+CN1028,MCom,Master of Commerce,Year 1,Semester 1,Advanced Accounting,Question Paper,Student_227,2024-11-12
+CN0648,MBA,Master of Business Administration,Year 3,Semester 6,Business Analytics,PDF Notes,Student_135,2024-11-12
+CN0032,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,Question Paper,Student_192,2024-11-13
+CN0677,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Networks,Assignment,Student_102,2024-11-13
+CN0681,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Java Programming,Question Paper,Student_173,2024-11-13
+CN0614,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Database Systems,PPT,Student_250,2024-11-14
+CN0891,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PPT,Student_032,2024-11-14
+CN0034,BSc,Bachelor of Science,Year 1,Semester 2,Mathematics,Question Paper,Student_079,2024-11-15
+CN0673,BCom,Bachelor of Commerce,Year 1,Semester 1,Cost Accounting,PDF Notes,Student_201,2024-11-15
+CN0340,BSc,Bachelor of Science,Year 3,Semester 5,Chemistry,PDF Notes,Student_168,2024-11-16
+CN0062,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,Assignment,Student_137,2024-11-16
+CN0880,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Assignment,Student_126,2024-11-17
+CN0346,BBA,Bachelor of Business Administration,Year 2,Semester 3,Accounting,Study Guide,Student_147,2024-11-18
+CN0245,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,PDF Notes,Student_135,2024-11-18
+CN0468,MBA,Master of Business Administration,Year 3,Semester 6,Business Analytics,PDF Notes,Student_118,2024-11-19
+CN0335,MCA,Master of Computer Applications,Year 3,Semester 6,Computer Networks,PDF Notes,Student_061,2024-11-19
+CN0440,BSc,Bachelor of Science,Year 2,Semester 3,Statistics,PDF Notes,Student_165,2024-11-19
+CN0060,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Database Systems,Question Paper,Student_031,2024-11-21
+CN0319,MBA,Master of Business Administration,Year 2,Semester 3,Human Resource Management,PDF Notes,Student_094,2024-11-21
+CN0147,MCom,Master of Commerce,Year 1,Semester 2,Advanced Accounting,PDF Notes,Student_097,2024-11-22
+CN0859,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Fundamentals,PDF Notes,Student_019,2024-11-23
+CN0292,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Economics,PDF Notes,Student_104,2024-11-23
+CN0433,MCA,Master of Computer Applications,Year 2,Semester 4,Database Management Systems,Assignment,Student_035,2024-11-23
+CN0137,MCom,Master of Commerce,Year 1,Semester 1,Tax Planning,PPT,Student_202,2024-11-24
+CN0266,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,Question Paper,Student_126,2024-11-24
+CN0936,MCA,Master of Computer Applications,Year 2,Semester 4,Computer Networks,PDF Notes,Student_214,2024-11-24
+CN0341,MCom,Master of Commerce,Year 2,Semester 4,International Business,PDF Notes,Student_104,2024-11-24
+CN0508,MCA,Master of Computer Applications,Year 2,Semester 4,Computer Networks,Question Paper,Student_231,2024-11-25
+CN1049,MCA,Master of Computer Applications,Year 3,Semester 5,Python Programming,Study Guide,Student_158,2024-11-26
+CN1059,MCA,Master of Computer Applications,Year 3,Semester 6,Data Structures,Question Paper,Student_096,2024-11-27
+CN0690,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Mathematics,Assignment,Student_178,2024-11-29
+CN0640,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,PPT,Student_011,2024-11-29
+CN0703,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,Study Guide,Student_141,2024-11-30
+CN0192,MBA,Master of Business Administration,Year 2,Semester 3,Human Resource Management,Question Paper,Student_212,2024-11-30
+CN0533,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,Question Paper,Student_083,2024-11-30
+CN0760,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Java Programming,Question Paper,Student_116,2024-12-02
+CN0077,BCom,Bachelor of Commerce,Year 2,Semester 4,Income Tax,Question Paper,Student_050,2024-12-02
+CN0955,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Web Development,PPT,Student_067,2024-12-03
+CN0124,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Networks,Question Paper,Student_075,2024-12-04
+CN0179,BCom,Bachelor of Commerce,Year 3,Semester 5,Financial Accounting,PPT,Student_053,2024-12-04
+CN0523,MCA,Master of Computer Applications,Year 3,Semester 5,Operating Systems,Study Guide,Student_022,2024-12-05
+CN0138,BA,Bachelor of Arts,Year 1,Semester 2,Media Studies,Question Paper,Student_097,2024-12-05
+CN0031,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,PDF Notes,Student_243,2024-12-06
+CN0772,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,PDF Notes,Student_097,2024-12-07
+CN0774,BCom,Bachelor of Commerce,Year 3,Semester 5,Auditing,PPT,Student_057,2024-12-09
+CN0613,MBA,Master of Business Administration,Year 3,Semester 6,Operations Management,PDF Notes,Student_042,2024-12-10
+CN0320,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,PPT,Student_099,2024-12-10
+CN0322,MCA,Master of Computer Applications,Year 3,Semester 6,Python Programming,Assignment,Student_006,2024-12-11
+CN0185,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Data Structures,Assignment,Student_189,2024-12-13
+CN0546,BCom,Bachelor of Commerce,Year 2,Semester 3,Business Law,Question Paper,Student_204,2024-12-14
+CN1085,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,PDF Notes,Student_242,2024-12-14
+CN0833,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,Study Guide,Student_036,2024-12-14
+CN0561,BA,Bachelor of Arts,Year 1,Semester 1,Political Science,PPT,Student_244,2024-12-16
+CN0878,BA,Bachelor of Arts,Year 1,Semester 2,Political Science,PDF Notes,Student_065,2024-12-19
+CN0488,BA,Bachelor of Arts,Year 3,Semester 6,Media Studies,Question Paper,Student_194,2024-12-24
+CN0917,MCom,Master of Commerce,Year 2,Semester 4,International Business,Assignment,Student_182,2024-12-26
+CN1048,MCom,Master of Commerce,Year 1,Semester 2,Advanced Accounting,PDF Notes,Student_004,2024-12-26
+CN0420,BA,Bachelor of Arts,Year 3,Semester 5,Sociology,Question Paper,Student_183,2024-12-26
+CN0353,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,PDF Notes,Student_200,2024-12-26
+CN0149,BA,Bachelor of Arts,Year 3,Semester 6,Media Studies,PDF Notes,Student_084,2024-12-26
+CN0734,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,PDF Notes,Student_245,2024-12-27
+CN0554,MCom,Master of Commerce,Year 2,Semester 4,Corporate Finance,PPT,Student_099,2024-12-27
+CN0542,BA,Bachelor of Arts,Year 3,Semester 5,Introduction to Psychology,PPT,Student_087,2024-12-29
+CN0104,MCA,Master of Computer Applications,Year 1,Semester 2,Machine Learning,Assignment,Student_134,2024-12-29
+CN0163,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Networks,PPT,Student_065,2024-12-29
+CN0744,BSc,Bachelor of Science,Year 1,Semester 2,Environmental Science,PDF Notes,Student_211,2024-12-29
+CN0379,BCom,Bachelor of Commerce,Year 2,Semester 3,Financial Accounting,PDF Notes,Student_190,2024-12-30
+CN0721,BCom,Bachelor of Commerce,Year 2,Semester 3,Corporate Accounting,Assignment,Student_063,2025-01-01
+CN0622,MBA,Master of Business Administration,Year 3,Semester 5,Business Analytics,PDF Notes,Student_079,2025-01-02
+CN0204,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,PDF Notes,Student_077,2025-01-02
+CN0874,BA,Bachelor of Arts,Year 2,Semester 4,English Literature,Assignment,Student_114,2025-01-03
+CN1083,MBA,Master of Business Administration,Year 2,Semester 3,Marketing Management,PDF Notes,Student_120,2025-01-11
+CN0791,BA,Bachelor of Arts,Year 2,Semester 3,Introduction to Psychology,PDF Notes,Student_230,2025-01-12
+CN1138,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,Assignment,Student_156,2025-01-12
+CN0871,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,PDF Notes,Student_028,2025-01-14
+CN1066,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,PPT,Student_200,2025-01-19
+CN1098,MBA,Master of Business Administration,Year 2,Semester 3,Business Analytics,PDF Notes,Student_084,2025-01-22
+CN0724,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,PDF Notes,Student_077,2025-01-22
+CN0642,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,Study Guide,Student_046,2025-01-24
+CN0048,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_109,2025-01-25
+CN0218,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Fundamentals,PDF Notes,Student_249,2025-01-27
+CN0355,MBA,Master of Business Administration,Year 1,Semester 1,Business Analytics,PPT,Student_048,2025-01-27
+CN0584,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,PPT,Student_239,2025-01-28
+CN0598,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Law,Assignment,Student_241,2025-01-28
+CN0002,MCA,Master of Computer Applications,Year 1,Semester 2,Web Technologies,Question Paper,Student_101,2025-01-29
+CN0276,BSc,Bachelor of Science,Year 2,Semester 4,Chemistry,PPT,Student_186,2025-01-29
+CN0330,BCom,Bachelor of Commerce,Year 2,Semester 3,Cost Accounting,PDF Notes,Student_066,2025-01-31
+CN0619,BCom,Bachelor of Commerce,Year 2,Semester 3,Auditing,Assignment,Student_115,2025-02-01
+CN0486,MBA,Master of Business Administration,Year 3,Semester 5,Business Analytics,PPT,Student_163,2025-02-01
+CN0498,MCA,Master of Computer Applications,Year 2,Semester 3,Web Technologies,PDF Notes,Student_117,2025-02-04
+CN0803,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Fundamentals,PPT,Student_074,2025-02-04
+CN0071,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,Assignment,Student_246,2025-02-04
+CN1050,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Statistics,Study Guide,Student_136,2025-02-04
+CN0313,MBA,Master of Business Administration,Year 3,Semester 6,Business Communication,PDF Notes,Student_148,2025-02-06
+CN0230,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Java Programming,Question Paper,Student_106,2025-02-06
+CN0558,BA,Bachelor of Arts,Year 1,Semester 2,Political Science,PPT,Student_170,2025-02-08
+CN0963,MCA,Master of Computer Applications,Year 2,Semester 4,Python Programming,PDF Notes,Student_035,2025-02-10
+CN0654,MCom,Master of Commerce,Year 3,Semester 5,Financial Markets,PDF Notes,Student_011,2025-02-13
+CN0356,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,Question Paper,Student_250,2025-02-16
+CN1174,BCA,Bachelor of Computer Applications,Year 3,Semester 5,C Programming,Question Paper,Student_221,2025-02-16
+CN0219,BCom,Bachelor of Commerce,Year 3,Semester 5,Cost Accounting,Assignment,Student_012,2025-02-17
+CN0611,MBA,Master of Business Administration,Year 1,Semester 2,Human Resource Management,PDF Notes,Student_095,2025-02-19
+CN1154,MCom,Master of Commerce,Year 1,Semester 1,Advanced Accounting,PDF Notes,Student_031,2025-02-23
+CN1014,MCA,Master of Computer Applications,Year 1,Semester 1,Python Programming,PDF Notes,Student_232,2025-02-23
+CN0131,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Economics,Question Paper,Student_191,2025-02-25
+CN0168,MBA,Master of Business Administration,Year 3,Semester 6,Operations Management,PDF Notes,Student_135,2025-02-28
+CN0743,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,Question Paper,Student_223,2025-03-01
+CN0903,BSc,Bachelor of Science,Year 1,Semester 2,Scientific Computing,Study Guide,Student_050,2025-03-02
+CN0250,BA,Bachelor of Arts,Year 1,Semester 1,Research Methods,Question Paper,Student_158,2025-03-02
+CN1136,MCom,Master of Commerce,Year 1,Semester 2,Corporate Finance,Question Paper,Student_221,2025-03-04
+CN1195,MCA,Master of Computer Applications,Year 3,Semester 6,Software Engineering,Study Guide,Student_245,2025-03-05
+CN0828,BA,Bachelor of Arts,Year 1,Semester 1,Media Studies,Question Paper,Student_182,2025-03-06
+CN0761,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,Question Paper,Student_145,2025-03-07
+CN0248,BCA,Bachelor of Computer Applications,Year 2,Semester 3,C Programming,Question Paper,Student_161,2025-03-09
+CN0458,MBA,Master of Business Administration,Year 1,Semester 2,Business Analytics,PDF Notes,Student_007,2025-03-11
+CN0455,BCA,Bachelor of Computer Applications,Year 1,Semester 2,C Programming,Study Guide,Student_057,2025-03-12
+CN0589,BA,Bachelor of Arts,Year 2,Semester 4,Research Methods,PPT,Student_201,2025-03-12
+CN0885,BBA,Bachelor of Business Administration,Year 2,Semester 3,Accounting,Study Guide,Student_017,2025-03-12
+CN0788,BA,Bachelor of Arts,Year 2,Semester 3,Sociology,PDF Notes,Student_192,2025-03-13
+CN0098,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Computer Networks,PDF Notes,Student_056,2025-03-13
+CN0719,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Networks,PDF Notes,Student_248,2025-03-15
+CN0328,BA,Bachelor of Arts,Year 1,Semester 1,Introduction to Psychology,Question Paper,Student_214,2025-03-15
+CN0148,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,PDF Notes,Student_220,2025-03-15
+CN0454,BCom,Bachelor of Commerce,Year 1,Semester 2,Cost Accounting,PDF Notes,Student_131,2025-03-16
+CN0195,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,PDF Notes,Student_052,2025-03-16
+CN1131,MCom,Master of Commerce,Year 3,Semester 5,Tax Planning,PDF Notes,Student_123,2025-03-19
+CN0600,MCA,Master of Computer Applications,Year 3,Semester 6,Operating Systems,Study Guide,Student_057,2025-03-20
+CN0132,BCom,Bachelor of Commerce,Year 3,Semester 5,Cost Accounting,PDF Notes,Student_009,2025-03-21
+CN0919,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,PPT,Student_051,2025-03-21
+CN1003,MBA,Master of Business Administration,Year 1,Semester 1,Strategic Management,PPT,Student_236,2025-03-23
+CN0979,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Networks,PDF Notes,Student_125,2025-03-24
+CN0709,BBA,Bachelor of Business Administration,Year 3,Semester 5,Organisational Behaviour,Question Paper,Student_243,2025-03-26
+CN1061,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_063,2025-03-26
+CN0597,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,PDF Notes,Student_198,2025-03-28
+CN1157,MBA,Master of Business Administration,Year 3,Semester 5,Business Communication,PPT,Student_147,2025-03-31
+CN0694,MCA,Master of Computer Applications,Year 2,Semester 4,Machine Learning,Study Guide,Student_211,2025-04-03
+CN0715,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Assignment,Student_246,2025-04-03
+CN0090,MCom,Master of Commerce,Year 2,Semester 4,International Business,Assignment,Student_228,2025-04-03
+CN0811,BBA,Bachelor of Business Administration,Year 1,Semester 1,Accounting,Question Paper,Student_146,2025-04-03
+CN0202,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Database Systems,Study Guide,Student_201,2025-04-03
+CN1110,BA,Bachelor of Arts,Year 1,Semester 1,Media Studies,Question Paper,Student_045,2025-04-04
+CN1004,MBA,Master of Business Administration,Year 2,Semester 4,Marketing Management,PDF Notes,Student_033,2025-04-04
+CN0227,BBA,Bachelor of Business Administration,Year 3,Semester 6,Business Statistics,PDF Notes,Student_038,2025-04-04
+CN0254,MBA,Master of Business Administration,Year 1,Semester 2,Strategic Management,Assignment,Student_153,2025-04-04
+CN0692,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,PDF Notes,Student_102,2025-04-04
+CN1171,MBA,Master of Business Administration,Year 1,Semester 2,Marketing Management,PDF Notes,Student_175,2025-04-05
+CN0827,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,PDF Notes,Student_244,2025-04-05
+CN1037,BCom,Bachelor of Commerce,Year 2,Semester 3,Cost Accounting,PPT,Student_235,2025-04-05
+CN0521,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Database Systems,Question Paper,Student_183,2025-04-05
+CN0983,MBA,Master of Business Administration,Year 1,Semester 1,Business Analytics,PPT,Student_241,2025-04-06
+CN1030,MBA,Master of Business Administration,Year 3,Semester 5,Financial Management,PDF Notes,Student_021,2025-04-06
+CN0796,BCom,Bachelor of Commerce,Year 2,Semester 4,Income Tax,Question Paper,Student_130,2025-04-07
+CN0485,BBA,Bachelor of Business Administration,Year 2,Semester 3,Organisational Behaviour,Question Paper,Student_201,2025-04-07
+CN0007,BCom,Bachelor of Commerce,Year 3,Semester 5,Financial Accounting,PDF Notes,Student_202,2025-04-07
+CN1040,MBA,Master of Business Administration,Year 2,Semester 3,Business Analytics,Study Guide,Student_193,2025-04-07
+CN0438,BCom,Bachelor of Commerce,Year 2,Semester 4,Cost Accounting,PDF Notes,Student_164,2025-04-09
+CN0512,MCA,Master of Computer Applications,Year 2,Semester 4,Software Engineering,PPT,Student_121,2025-04-09
+CN0081,MBA,Master of Business Administration,Year 1,Semester 2,Marketing Management,PPT,Student_207,2025-04-09
+CN0451,MCom,Master of Commerce,Year 1,Semester 2,Advanced Accounting,PDF Notes,Student_093,2025-04-10
+CN0667,BBA,Bachelor of Business Administration,Year 2,Semester 4,Principles of Management,PDF Notes,Student_191,2025-04-11
+CN0718,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Law,PDF Notes,Student_217,2025-04-11
+CN0157,BCom,Bachelor of Commerce,Year 3,Semester 5,Auditing,PDF Notes,Student_109,2025-04-11
+CN0493,BCom,Bachelor of Commerce,Year 2,Semester 3,Income Tax,PDF Notes,Student_047,2025-04-11
+CN1034,MBA,Master of Business Administration,Year 3,Semester 6,Strategic Management,PDF Notes,Student_214,2025-04-11
+CN0978,MCA,Master of Computer Applications,Year 1,Semester 2,Web Technologies,PDF Notes,Student_198,2025-04-12
+CN0608,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_191,2025-04-12
+CN0861,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Web Development,PDF Notes,Student_187,2025-04-13
+CN0141,BCom,Bachelor of Commerce,Year 1,Semester 2,Income Tax,PPT,Student_114,2025-04-13
+CN0657,MCom,Master of Commerce,Year 1,Semester 1,International Business,PDF Notes,Student_119,2025-04-13
+CN1140,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,PDF Notes,Student_050,2025-04-14
+CN0380,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,Question Paper,Student_056,2025-04-14
+CN1170,MBA,Master of Business Administration,Year 2,Semester 3,Operations Management,Assignment,Student_165,2025-04-15
+CN0169,BA,Bachelor of Arts,Year 2,Semester 3,English Literature,Assignment,Student_083,2025-04-16
+CN0927,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,PDF Notes,Student_145,2025-04-16
+CN0404,BBA,Bachelor of Business Administration,Year 3,Semester 5,Organisational Behaviour,PDF Notes,Student_044,2025-04-17
+CN0136,BCom,Bachelor of Commerce,Year 2,Semester 4,Cost Accounting,Assignment,Student_027,2025-04-17
+CN0926,BBA,Bachelor of Business Administration,Year 1,Semester 1,Accounting,Question Paper,Student_184,2025-04-17
+CN0318,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,Question Paper,Student_104,2025-04-17
+CN0988,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Database Systems,PPT,Student_093,2025-04-17
+CN0759,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,Assignment,Student_120,2025-04-19
+CN0750,MCA,Master of Computer Applications,Year 2,Semester 3,Database Management Systems,PDF Notes,Student_138,2025-04-19
+CN0424,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Database Systems,PPT,Student_078,2025-04-20
+CN0281,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Statistics,PPT,Student_018,2025-04-20
+CN0084,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,Study Guide,Student_240,2025-04-21
+CN0763,BBA,Bachelor of Business Administration,Year 2,Semester 4,Organisational Behaviour,Question Paper,Student_069,2025-04-22
+CN0824,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,PDF Notes,Student_186,2025-04-23
+CN0092,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Law,PPT,Student_106,2025-04-23
+CN0755,BCom,Bachelor of Commerce,Year 2,Semester 3,Corporate Accounting,PDF Notes,Student_002,2025-04-23
+CN0513,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,PDF Notes,Student_061,2025-04-23
+CN0099,MCom,Master of Commerce,Year 3,Semester 5,Tax Planning,PDF Notes,Student_013,2025-04-23
+CN1172,BCom,Bachelor of Commerce,Year 1,Semester 2,Cost Accounting,Assignment,Student_233,2025-04-24
+CN0548,MCA,Master of Computer Applications,Year 2,Semester 3,Machine Learning,PDF Notes,Student_097,2025-04-24
+CN0530,MCA,Master of Computer Applications,Year 2,Semester 3,Data Structures,Question Paper,Student_168,2025-04-24
+CN0544,BBA,Bachelor of Business Administration,Year 3,Semester 5,Accounting,PDF Notes,Student_083,2025-04-24
+CN0203,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Networks,PPT,Student_073,2025-04-24
+CN1134,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,PDF Notes,Student_066,2025-04-24
+CN0377,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,PDF Notes,Student_174,2025-04-25
+CN0268,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,Study Guide,Student_241,2025-04-27
+CN0413,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Networks,PDF Notes,Student_026,2025-04-30
+CN0952,MCA,Master of Computer Applications,Year 1,Semester 2,Web Technologies,PDF Notes,Student_114,2025-05-02
+CN0015,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,Study Guide,Student_092,2025-05-03
+CN1031,BSc,Bachelor of Science,Year 1,Semester 2,Physics,Question Paper,Student_009,2025-05-03
+CN1011,MBA,Master of Business Administration,Year 2,Semester 4,Business Analytics,PDF Notes,Student_053,2025-05-04
+CN0618,BSc,Bachelor of Science,Year 1,Semester 2,Scientific Computing,PDF Notes,Student_184,2025-05-05
+CN0953,MCA,Master of Computer Applications,Year 3,Semester 6,Machine Learning,PDF Notes,Student_229,2025-05-05
+CN0792,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Java Programming,PDF Notes,Student_192,2025-05-07
+CN0852,MBA,Master of Business Administration,Year 2,Semester 4,Financial Management,Question Paper,Student_233,2025-05-07
+CN0593,MCom,Master of Commerce,Year 1,Semester 1,International Business,PPT,Student_048,2025-05-07
+CN0255,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Web Development,PDF Notes,Student_249,2025-05-09
+CN1127,MCA,Master of Computer Applications,Year 1,Semester 1,Software Engineering,Assignment,Student_179,2025-05-09
+CN0981,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Web Development,PDF Notes,Student_174,2025-05-09
+CN0139,BBA,Bachelor of Business Administration,Year 3,Semester 6,Marketing,PDF Notes,Student_099,2025-05-09
+CN0196,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,PDF Notes,Student_233,2025-05-09
+CN1023,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,Question Paper,Student_002,2025-05-09
+CN0945,MCom,Master of Commerce,Year 2,Semester 3,Tax Planning,Study Guide,Student_239,2025-05-10
+CN0713,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PPT,Student_216,2025-05-10
+CN1073,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,Question Paper,Student_074,2025-05-10
+CN0215,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Question Paper,Student_233,2025-05-12
+CN0199,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,Assignment,Student_238,2025-05-12
+CN0042,MCA,Master of Computer Applications,Year 1,Semester 1,Python Programming,PPT,Student_171,2025-05-13
+CN0232,MCA,Master of Computer Applications,Year 3,Semester 6,Software Engineering,PPT,Student_130,2025-05-13
+CN1058,BSc,Bachelor of Science,Year 1,Semester 1,Mathematics,Question Paper,Student_108,2025-05-13
+CN0982,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_214,2025-05-13
+CN0902,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Data Structures,Question Paper,Student_194,2025-05-14
+CN0731,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Database Systems,PPT,Student_112,2025-05-14
+CN0742,BA,Bachelor of Arts,Year 2,Semester 3,English Literature,Question Paper,Student_199,2025-05-16
+CN0698,BA,Bachelor of Arts,Year 1,Semester 1,Political Science,Assignment,Student_014,2025-05-16
+CN0496,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,Study Guide,Student_032,2025-05-17
+CN0189,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,Question Paper,Student_165,2025-05-17
+CN0159,BCom,Bachelor of Commerce,Year 2,Semester 3,Cost Accounting,PDF Notes,Student_139,2025-05-17
+CN0183,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,PDF Notes,Student_206,2025-05-18
+CN0306,BCom,Bachelor of Commerce,Year 1,Semester 2,Auditing,PDF Notes,Student_045,2025-05-19
+CN0943,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Fundamentals,PDF Notes,Student_249,2025-05-20
+CN0430,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Database Systems,PDF Notes,Student_243,2025-05-20
+CN0886,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,Question Paper,Student_150,2025-05-20
+CN1135,MCA,Master of Computer Applications,Year 2,Semester 4,Computer Networks,PPT,Student_068,2025-05-21
+CN1077,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Data Structures,Question Paper,Student_023,2025-05-21
+CN0482,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Mathematics,Study Guide,Student_095,2025-05-22
+CN0928,MCA,Master of Computer Applications,Year 1,Semester 1,Python Programming,PDF Notes,Student_006,2025-05-22
+CN0128,MCA,Master of Computer Applications,Year 3,Semester 5,Machine Learning,Assignment,Student_104,2025-05-22
+CN1153,BCom,Bachelor of Commerce,Year 3,Semester 6,Cost Accounting,PPT,Student_008,2025-05-22
+CN1035,BA,Bachelor of Arts,Year 1,Semester 1,Political Science,PPT,Student_233,2025-05-23
+CN0348,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,Assignment,Student_065,2025-05-23
+CN0707,BSc,Bachelor of Science,Year 1,Semester 2,Physics,PDF Notes,Student_248,2025-05-24
+CN1184,MCA,Master of Computer Applications,Year 2,Semester 4,Software Engineering,Question Paper,Student_134,2025-05-24
+CN0461,BSc,Bachelor of Science,Year 3,Semester 5,Physics,Study Guide,Student_095,2025-05-27
+CN0752,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Economics,Question Paper,Student_119,2025-05-27
+CN0780,MBA,Master of Business Administration,Year 1,Semester 2,Business Analytics,PDF Notes,Student_133,2025-05-30
+CN1068,BCom,Bachelor of Commerce,Year 1,Semester 2,Financial Accounting,PDF Notes,Student_205,2025-05-31
+CN0484,BA,Bachelor of Arts,Year 3,Semester 5,Media Studies,Assignment,Student_025,2025-06-02
+CN0704,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,PDF Notes,Student_033,2025-06-04
+CN0116,BCom,Bachelor of Commerce,Year 1,Semester 1,Cost Accounting,PDF Notes,Student_099,2025-06-05
+CN0293,BA,Bachelor of Arts,Year 2,Semester 4,Research Methods,PDF Notes,Student_213,2025-06-07
+CN0727,BA,Bachelor of Arts,Year 1,Semester 2,Political Science,PDF Notes,Student_101,2025-06-12
+CN0624,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,PDF Notes,Student_073,2025-06-12
+CN0345,MBA,Master of Business Administration,Year 2,Semester 4,Operations Management,PDF Notes,Student_242,2025-06-12
+CN0369,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,PPT,Student_079,2025-06-13
+CN0563,MBA,Master of Business Administration,Year 2,Semester 4,Business Analytics,Question Paper,Student_108,2025-06-13
+CN0994,BSc,Bachelor of Science,Year 1,Semester 2,Statistics,PDF Notes,Student_085,2025-06-15
+CN0867,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PDF Notes,Student_079,2025-06-16
+CN0818,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Database Systems,PDF Notes,Student_092,2025-06-16
+CN0576,MCom,Master of Commerce,Year 2,Semester 3,Advanced Accounting,PDF Notes,Student_134,2025-06-20
+CN0439,MBA,Master of Business Administration,Year 3,Semester 5,Marketing Management,Assignment,Student_112,2025-06-21
+CN0082,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,Study Guide,Student_092,2025-06-24
+CN0311,BA,Bachelor of Arts,Year 1,Semester 2,Media Studies,Study Guide,Student_033,2025-06-25
+CN1108,MCA,Master of Computer Applications,Year 2,Semester 3,Computer Networks,PDF Notes,Student_247,2025-06-26
+CN0427,BCom,Bachelor of Commerce,Year 1,Semester 1,Corporate Accounting,PPT,Student_016,2025-06-27
+CN0620,BBA,Bachelor of Business Administration,Year 2,Semester 3,Organisational Behaviour,Assignment,Student_071,2025-06-27
+CN0639,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Database Systems,Question Paper,Student_053,2025-06-27
+CN0233,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Java Programming,PDF Notes,Student_120,2025-06-28
+CN0078,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,Assignment,Student_033,2025-06-29
+CN1105,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Law,Assignment,Student_150,2025-07-02
+CN0965,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,Study Guide,Student_096,2025-07-02
+CN0091,MBA,Master of Business Administration,Year 2,Semester 3,Operations Management,Study Guide,Student_027,2025-07-03
+CN0270,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Database Systems,Study Guide,Student_197,2025-07-03
+CN0536,BA,Bachelor of Arts,Year 2,Semester 4,English Literature,Question Paper,Student_051,2025-07-04
+CN0921,BCom,Bachelor of Commerce,Year 2,Semester 3,Auditing,PDF Notes,Student_198,2025-07-04
+CN0556,MCom,Master of Commerce,Year 1,Semester 2,Tax Planning,Study Guide,Student_240,2025-07-05
+CN0334,MBA,Master of Business Administration,Year 1,Semester 1,Strategic Management,PDF Notes,Student_113,2025-07-05
+CN0621,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,Question Paper,Student_194,2025-07-05
+CN0316,MBA,Master of Business Administration,Year 3,Semester 6,Financial Management,PPT,Student_201,2025-07-06
+CN0145,BA,Bachelor of Arts,Year 2,Semester 4,Media Studies,PDF Notes,Student_042,2025-07-07
+CN0771,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Law,PPT,Student_174,2025-07-08
+CN0274,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,Assignment,Student_217,2025-07-11
+CN0865,MCA,Master of Computer Applications,Year 1,Semester 1,Machine Learning,PDF Notes,Student_144,2025-07-12
+CN0535,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Database Systems,PDF Notes,Student_114,2025-07-13
+CN1089,BSc,Bachelor of Science,Year 1,Semester 2,Data Analytics,PDF Notes,Student_019,2025-07-14
+CN0820,MCA,Master of Computer Applications,Year 2,Semester 4,Data Structures,PPT,Student_148,2025-07-15
+CN0976,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Fundamentals,Question Paper,Student_172,2025-07-15
+CN1013,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Mathematics,Assignment,Student_065,2025-07-15
+CN0288,BSc,Bachelor of Science,Year 2,Semester 4,Data Analytics,Question Paper,Student_031,2025-07-15
+CN0118,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Data Structures,PDF Notes,Student_066,2025-07-17
+CN0200,MCA,Master of Computer Applications,Year 2,Semester 4,Web Technologies,PPT,Student_124,2025-07-18
+CN0429,BA,Bachelor of Arts,Year 2,Semester 4,English Literature,Assignment,Student_140,2025-07-20
+CN1160,MCA,Master of Computer Applications,Year 1,Semester 2,Machine Learning,PPT,Student_141,2025-07-24
+CN0228,BBA,Bachelor of Business Administration,Year 3,Semester 5,Business Economics,PDF Notes,Student_127,2025-07-25
+CN0688,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Assignment,Student_183,2025-07-25
+CN1137,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PPT,Student_246,2025-07-26
+CN1187,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Database Systems,PDF Notes,Student_088,2025-07-29
+CN0837,BBA,Bachelor of Business Administration,Year 1,Semester 1,Entrepreneurship,Assignment,Student_216,2025-07-30
+CN1132,MCA,Master of Computer Applications,Year 2,Semester 3,Computer Networks,Question Paper,Student_210,2025-08-02
+CN0490,MBA,Master of Business Administration,Year 1,Semester 2,Human Resource Management,Assignment,Student_043,2025-08-04
+CN1193,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Mathematics,Assignment,Student_081,2025-08-04
+CN0302,MCom,Master of Commerce,Year 1,Semester 2,Tax Planning,Question Paper,Student_045,2025-08-05
+CN0801,MCom,Master of Commerce,Year 1,Semester 1,Advanced Accounting,Question Paper,Student_128,2025-08-06
+CN0550,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,Question Paper,Student_173,2025-08-10
+CN0937,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,PPT,Student_159,2025-08-10
+CN0665,MCA,Master of Computer Applications,Year 2,Semester 4,Operating Systems,PDF Notes,Student_248,2025-08-10
+CN0184,MCA,Master of Computer Applications,Year 3,Semester 6,Python Programming,PDF Notes,Student_135,2025-08-11
+CN0807,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Computer Fundamentals,Question Paper,Student_152,2025-08-13
+CN0088,MBA,Master of Business Administration,Year 2,Semester 4,Business Communication,Assignment,Student_163,2025-08-14
+CN0155,MCA,Master of Computer Applications,Year 1,Semester 2,Web Technologies,Assignment,Student_013,2025-08-17
+CN1033,BA,Bachelor of Arts,Year 1,Semester 1,Sociology,PDF Notes,Student_074,2025-08-17
+CN0417,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,PDF Notes,Student_168,2025-08-18
+CN0297,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,Question Paper,Student_104,2025-08-19
+CN0162,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Law,PPT,Student_182,2025-08-20
+CN0514,MBA,Master of Business Administration,Year 3,Semester 6,Human Resource Management,PDF Notes,Student_034,2025-08-21
+CN0257,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Java Programming,Assignment,Student_103,2025-08-22
+CN0635,BA,Bachelor of Arts,Year 2,Semester 3,English Literature,PDF Notes,Student_047,2025-08-25
+CN0437,BCom,Bachelor of Commerce,Year 1,Semester 2,Cost Accounting,Assignment,Student_221,2025-08-25
+CN1084,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Statistics,PDF Notes,Student_036,2025-08-25
+CN0702,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,PDF Notes,Student_078,2025-08-26
+CN1143,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Database Systems,Question Paper,Student_168,2025-08-27
+CN1192,MCA,Master of Computer Applications,Year 3,Semester 5,Software Engineering,PDF Notes,Student_168,2025-08-27
+CN0459,MCA,Master of Computer Applications,Year 3,Semester 5,Data Structures,Study Guide,Student_155,2025-08-28
+CN0973,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Statistics,Question Paper,Student_160,2025-08-29
+CN0916,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Statistics,Question Paper,Student_100,2025-08-30
+CN1057,MBA,Master of Business Administration,Year 2,Semester 3,Business Analytics,Question Paper,Student_140,2025-08-31
+CN0572,BBA,Bachelor of Business Administration,Year 2,Semester 4,Principles of Management,PDF Notes,Student_174,2025-09-02
+CN1016,MBA,Master of Business Administration,Year 3,Semester 5,Business Analytics,Study Guide,Student_157,2025-09-03
+CN1081,BSc,Bachelor of Science,Year 1,Semester 2,Physics,PDF Notes,Student_178,2025-09-05
+CN0465,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Fundamentals,Assignment,Student_052,2025-09-05
+CN0987,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Computer Fundamentals,PDF Notes,Student_230,2025-09-08
+CN0897,BBA,Bachelor of Business Administration,Year 3,Semester 6,Business Economics,Assignment,Student_042,2025-09-09
+CN0426,BA,Bachelor of Arts,Year 1,Semester 1,Media Studies,Question Paper,Student_091,2025-09-11
+CN0363,MBA,Master of Business Administration,Year 2,Semester 4,Financial Management,PDF Notes,Student_153,2025-09-15
+CN0714,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,Assignment,Student_244,2025-09-18
+CN0958,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Web Development,PDF Notes,Student_035,2025-09-19
+CN0103,BA,Bachelor of Arts,Year 1,Semester 2,English Literature,PDF Notes,Student_138,2025-09-19
+CN1067,MBA,Master of Business Administration,Year 2,Semester 3,Strategic Management,PDF Notes,Student_228,2025-09-23
+CN1092,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Law,Assignment,Student_147,2025-09-24
+CN0631,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_111,2025-09-25
+CN0130,BA,Bachelor of Arts,Year 1,Semester 1,Political Science,Assignment,Student_210,2025-09-25
+CN0881,MBA,Master of Business Administration,Year 3,Semester 5,Marketing Management,Assignment,Student_170,2025-09-26
+CN0206,MCom,Master of Commerce,Year 3,Semester 5,Corporate Finance,PDF Notes,Student_165,2025-09-27
+CN0237,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Mathematics,PPT,Student_107,2025-09-28
+CN0500,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,PDF Notes,Student_099,2025-09-28
+CN0770,MCom,Master of Commerce,Year 1,Semester 2,Financial Markets,PPT,Student_074,2025-09-29
+CN0997,BCom,Bachelor of Commerce,Year 2,Semester 4,Cost Accounting,PPT,Student_185,2025-09-30
+CN0810,MCA,Master of Computer Applications,Year 3,Semester 5,Machine Learning,PDF Notes,Student_102,2025-10-01
+CN1168,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,Question Paper,Student_250,2025-10-03
+CN0503,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Question Paper,Student_044,2025-10-04
+CN0333,MCom,Master of Commerce,Year 3,Semester 5,Advanced Accounting,Question Paper,Student_172,2025-10-06
+CN1142,MBA,Master of Business Administration,Year 1,Semester 2,Financial Management,PPT,Student_133,2025-10-06
+CN0066,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,PDF Notes,Student_072,2025-10-06
+CN0344,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,Assignment,Student_142,2025-10-08
+CN0765,BBA,Bachelor of Business Administration,Year 2,Semester 3,Principles of Management,Assignment,Student_186,2025-10-08
+CN0234,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Economics,PPT,Student_013,2025-10-11
+CN0869,MBA,Master of Business Administration,Year 2,Semester 3,Business Communication,Assignment,Student_029,2025-10-12
+CN0710,MCom,Master of Commerce,Year 3,Semester 5,International Business,PDF Notes,Student_071,2025-10-16
+CN0525,BSc,Bachelor of Science,Year 2,Semester 4,Scientific Computing,PDF Notes,Student_049,2025-10-17
+CN1199,MCom,Master of Commerce,Year 2,Semester 3,Financial Markets,PDF Notes,Student_131,2025-10-17
+CN1036,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Statistics,Question Paper,Student_008,2025-10-17
+CN1198,MCA,Master of Computer Applications,Year 3,Semester 6,Operating Systems,PPT,Student_156,2025-10-18
+CN0751,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,PDF Notes,Student_231,2025-10-18
+CN0599,MCom,Master of Commerce,Year 2,Semester 3,Research Methodology,Study Guide,Student_020,2025-10-19
+CN0549,BCom,Bachelor of Commerce,Year 2,Semester 3,Business Law,PDF Notes,Student_199,2025-10-20
+CN0476,MBA,Master of Business Administration,Year 1,Semester 2,Business Communication,PDF Notes,Student_208,2025-10-20
+CN0121,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,Question Paper,Student_058,2025-10-21
+CN0787,MBA,Master of Business Administration,Year 1,Semester 2,Human Resource Management,PDF Notes,Student_043,2025-10-22
+CN0814,MBA,Master of Business Administration,Year 3,Semester 6,Marketing Management,PDF Notes,Student_187,2025-10-22
+CN1002,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Web Development,PPT,Student_230,2025-10-23
+CN0607,MBA,Master of Business Administration,Year 3,Semester 6,Financial Management,Question Paper,Student_197,2025-10-25
+CN0186,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_053,2025-10-26
+CN1060,BCom,Bachelor of Commerce,Year 3,Semester 6,Auditing,PPT,Student_006,2025-10-26
+CN1087,MBA,Master of Business Administration,Year 2,Semester 3,Human Resource Management,PDF Notes,Student_244,2025-10-29
+CN1147,MCA,Master of Computer Applications,Year 1,Semester 1,Computer Networks,PDF Notes,Student_067,2025-10-30
+CN0190,BBA,Bachelor of Business Administration,Year 3,Semester 6,Entrepreneurship,Question Paper,Student_094,2025-11-02
+CN0989,MCA,Master of Computer Applications,Year 2,Semester 3,Web Technologies,Question Paper,Student_056,2025-11-02
+CN0170,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,PDF Notes,Student_101,2025-11-03
+CN0321,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,PPT,Student_129,2025-11-03
+CN0839,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,PDF Notes,Student_241,2025-11-03
+CN0872,MBA,Master of Business Administration,Year 2,Semester 3,Business Analytics,PPT,Student_111,2025-11-04
+CN0010,BBA,Bachelor of Business Administration,Year 2,Semester 4,Accounting,Question Paper,Student_199,2025-11-05
+CN0043,MBA,Master of Business Administration,Year 3,Semester 6,Strategic Management,PDF Notes,Student_058,2025-11-05
+CN0671,BSc,Bachelor of Science,Year 2,Semester 3,Data Analytics,PPT,Student_202,2025-11-05
+CN0238,BCom,Bachelor of Commerce,Year 1,Semester 1,Cost Accounting,Question Paper,Student_029,2025-11-05
+CN0660,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,PPT,Student_071,2025-11-09
+CN0212,MCom,Master of Commerce,Year 2,Semester 3,Tax Planning,PPT,Student_246,2025-11-09
+CN0499,MCA,Master of Computer Applications,Year 3,Semester 5,Machine Learning,Question Paper,Student_037,2025-11-10
+CN0125,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Java Programming,PDF Notes,Student_005,2025-11-10
+CN0366,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Computer Fundamentals,PDF Notes,Student_191,2025-11-10
+CN0294,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,Study Guide,Student_146,2025-11-10
+CN0047,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_109,2025-11-10
+CN0854,MBA,Master of Business Administration,Year 1,Semester 2,Human Resource Management,PDF Notes,Student_031,2025-11-10
+CN0821,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,Question Paper,Student_224,2025-11-11
+CN0746,BBA,Bachelor of Business Administration,Year 3,Semester 5,Business Economics,PPT,Student_148,2025-11-11
+CN0004,BCA,Bachelor of Computer Applications,Year 3,Semester 6,C Programming,PDF Notes,Student_137,2025-11-12
+CN0462,MCA,Master of Computer Applications,Year 2,Semester 4,Operating Systems,Question Paper,Student_030,2025-11-13
+CN0295,BBA,Bachelor of Business Administration,Year 3,Semester 6,Marketing,Assignment,Student_057,2025-11-13
+CN0398,BSc,Bachelor of Science,Year 2,Semester 4,Scientific Computing,PPT,Student_219,2025-11-13
+CN0246,BSc,Bachelor of Science,Year 2,Semester 4,Environmental Science,Study Guide,Student_118,2025-11-14
+CN0723,MCom,Master of Commerce,Year 2,Semester 3,Advanced Accounting,Question Paper,Student_126,2025-11-14
+CN1006,BSc,Bachelor of Science,Year 1,Semester 2,Physics,Assignment,Student_052,2025-11-14
+CN0609,MBA,Master of Business Administration,Year 2,Semester 4,Business Communication,Question Paper,Student_011,2025-11-14
+CN0687,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,PDF Notes,Student_203,2025-11-14
+CN0732,MBA,Master of Business Administration,Year 2,Semester 4,Operations Management,Assignment,Student_218,2025-11-15
+CN0305,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Assignment,Student_131,2025-11-15
+CN0809,MCA,Master of Computer Applications,Year 2,Semester 3,Web Technologies,Assignment,Student_085,2025-11-15
+CN0135,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Computer Networks,Assignment,Student_095,2025-11-17
+CN0934,MBA,Master of Business Administration,Year 2,Semester 3,Operations Management,Assignment,Student_200,2025-11-17
+CN0808,BA,Bachelor of Arts,Year 2,Semester 4,Media Studies,PPT,Student_207,2025-11-18
+CN0019,BBA,Bachelor of Business Administration,Year 2,Semester 3,Accounting,PPT,Student_011,2025-11-19
+CN0722,BCom,Bachelor of Commerce,Year 2,Semester 3,Business Law,PDF Notes,Student_248,2025-11-19
+CN0957,BA,Bachelor of Arts,Year 2,Semester 4,Media Studies,Assignment,Student_084,2025-11-20
+CN0602,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Economics,PPT,Student_004,2025-11-20
+CN0526,MCA,Master of Computer Applications,Year 1,Semester 2,Software Engineering,Assignment,Student_177,2025-11-20
+CN0892,MCom,Master of Commerce,Year 1,Semester 1,International Business,PPT,Student_021,2025-11-20
+CN0450,BCom,Bachelor of Commerce,Year 2,Semester 4,Auditing,PPT,Student_153,2025-11-21
+CN0495,BCom,Bachelor of Commerce,Year 1,Semester 1,Auditing,PDF Notes,Student_041,2025-11-22
+CN0832,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Fundamentals,PDF Notes,Student_219,2025-11-22
+CN0850,MCA,Master of Computer Applications,Year 2,Semester 3,Machine Learning,PDF Notes,Student_184,2025-11-22
+CN0729,BSc,Bachelor of Science,Year 3,Semester 5,Data Analytics,PDF Notes,Student_235,2025-11-23
+CN0913,MCA,Master of Computer Applications,Year 2,Semester 4,Software Engineering,Study Guide,Student_046,2025-11-24
+CN0001,MCom,Master of Commerce,Year 3,Semester 5,Tax Planning,Assignment,Student_180,2025-11-24
+CN0050,BBA,Bachelor of Business Administration,Year 3,Semester 5,Marketing,Question Paper,Student_192,2025-11-24
+CN0436,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,PDF Notes,Student_009,2025-11-24
+CN0113,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Economics,PPT,Student_234,2025-11-25
+CN0164,MCA,Master of Computer Applications,Year 2,Semester 3,Data Structures,PDF Notes,Student_222,2025-11-27
+CN1158,BA,Bachelor of Arts,Year 1,Semester 1,Sociology,Study Guide,Student_050,2025-11-30
+CN0269,BSc,Bachelor of Science,Year 2,Semester 3,Physics,PDF Notes,Student_119,2025-12-01
+CN0489,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,Assignment,Student_135,2025-12-01
+CN0161,BSc,Bachelor of Science,Year 2,Semester 4,Environmental Science,Study Guide,Student_179,2025-12-02
+CN0705,BSc,Bachelor of Science,Year 2,Semester 4,Environmental Science,PDF Notes,Student_171,2025-12-03
+CN0990,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,Assignment,Student_053,2025-12-05
+CN0966,BCA,Bachelor of Computer Applications,Year 1,Semester 2,C Programming,PDF Notes,Student_033,2025-12-09
+CN0414,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,Assignment,Student_231,2025-12-09
+CN0102,BCA,Bachelor of Computer Applications,Year 3,Semester 6,C Programming,Assignment,Student_132,2025-12-14
+CN0577,MCom,Master of Commerce,Year 1,Semester 1,Tax Planning,PPT,Student_189,2025-12-15
+CN0231,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,PDF Notes,Student_192,2025-12-16
+CN0532,BBA,Bachelor of Business Administration,Year 2,Semester 4,Marketing,PDF Notes,Student_045,2025-12-21
+CN0663,BBA,Bachelor of Business Administration,Year 2,Semester 4,Accounting,PDF Notes,Student_225,2025-12-23
+CN0382,MBA,Master of Business Administration,Year 3,Semester 6,Human Resource Management,PPT,Student_050,2025-12-25
+CN0793,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PPT,Student_163,2025-12-31
+CN0370,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,PPT,Student_139,2026-01-03
+CN1188,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,PDF Notes,Student_193,2026-01-03
+CN0314,BSc,Bachelor of Science,Year 1,Semester 1,Data Analytics,PDF Notes,Student_113,2026-01-06
+CN1189,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Study Guide,Student_012,2026-01-08
+CN0358,MCA,Master of Computer Applications,Year 1,Semester 2,Web Technologies,PPT,Student_005,2026-01-12
+CN0974,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Database Systems,PPT,Student_141,2026-01-12
+CN0478,BA,Bachelor of Arts,Year 2,Semester 3,Sociology,Question Paper,Student_193,2026-01-12
+CN0552,BA,Bachelor of Arts,Year 2,Semester 4,Media Studies,Question Paper,Student_077,2026-01-14
+CN0773,BBA,Bachelor of Business Administration,Year 1,Semester 2,Entrepreneurship,PDF Notes,Student_215,2026-01-15
+CN1047,MBA,Master of Business Administration,Year 1,Semester 2,Business Communication,PPT,Student_163,2026-01-16
+CN0224,BA,Bachelor of Arts,Year 3,Semester 5,Political Science,PPT,Student_216,2026-01-19
+CN0610,BBA,Bachelor of Business Administration,Year 2,Semester 4,Organisational Behaviour,PDF Notes,Student_133,2026-01-19
+CN1116,BSc,Bachelor of Science,Year 1,Semester 1,Environmental Science,PDF Notes,Student_154,2026-01-22
+CN0845,MBA,Master of Business Administration,Year 3,Semester 5,Operations Management,PDF Notes,Student_146,2026-01-23
+CN0466,BCom,Bachelor of Commerce,Year 1,Semester 1,Auditing,PDF Notes,Student_022,2026-01-26
+CN0442,MBA,Master of Business Administration,Year 2,Semester 4,Business Communication,PPT,Student_135,2026-01-28
+CN0502,BSc,Bachelor of Science,Year 1,Semester 1,Scientific Computing,Question Paper,Student_058,2026-01-29
+CN0033,MBA,Master of Business Administration,Year 2,Semester 3,Operations Management,PDF Notes,Student_109,2026-01-30
+CN0349,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,PDF Notes,Student_179,2026-02-02
+CN0907,BA,Bachelor of Arts,Year 1,Semester 1,Media Studies,Assignment,Student_077,2026-02-03
+CN0844,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Java Programming,PDF Notes,Student_167,2026-02-04
+CN0056,BSc,Bachelor of Science,Year 1,Semester 1,Environmental Science,PPT,Student_022,2026-02-05
+CN0567,MCom,Master of Commerce,Year 1,Semester 2,International Business,Assignment,Student_249,2026-02-06
+CN1094,BSc,Bachelor of Science,Year 1,Semester 1,Physics,Question Paper,Student_172,2026-02-07
+CN1019,BCom,Bachelor of Commerce,Year 1,Semester 1,Income Tax,Question Paper,Student_231,2026-02-08
+CN0890,MCA,Master of Computer Applications,Year 1,Semester 1,Software Engineering,PDF Notes,Student_045,2026-02-09
+CN0592,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,Question Paper,Student_244,2026-02-14
+CN0893,MCA,Master of Computer Applications,Year 1,Semester 2,Machine Learning,PDF Notes,Student_148,2026-02-18
+CN0914,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,Assignment,Student_197,2026-02-23
+CN0057,MCom,Master of Commerce,Year 1,Semester 2,Corporate Finance,PDF Notes,Student_225,2026-02-23
+CN0860,MCom,Master of Commerce,Year 2,Semester 3,Advanced Accounting,PDF Notes,Student_061,2026-02-24
+CN1149,BCom,Bachelor of Commerce,Year 2,Semester 3,Business Law,PDF Notes,Student_181,2026-02-25
+CN0146,BA,Bachelor of Arts,Year 2,Semester 4,English Literature,PPT,Student_075,2026-02-25
+CN1091,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,Assignment,Student_231,2026-02-25
+CN0343,BA,Bachelor of Arts,Year 1,Semester 1,Research Methods,PDF Notes,Student_126,2026-02-26
+CN0784,BCom,Bachelor of Commerce,Year 1,Semester 1,Income Tax,Study Guide,Student_157,2026-02-27
+CN1183,MCA,Master of Computer Applications,Year 3,Semester 6,Web Technologies,PPT,Student_136,2026-03-01
+CN0119,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_083,2026-03-01
+CN0473,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,PDF Notes,Student_025,2026-03-01
+CN0747,MCA,Master of Computer Applications,Year 2,Semester 3,Operating Systems,PDF Notes,Student_067,2026-03-04
+CN1107,BSc,Bachelor of Science,Year 2,Semester 3,Data Analytics,PPT,Student_061,2026-03-06
+CN0954,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,Question Paper,Student_195,2026-03-08
+CN0273,MCA,Master of Computer Applications,Year 3,Semester 5,Operating Systems,Study Guide,Student_008,2026-03-08
+CN0359,BBA,Bachelor of Business Administration,Year 1,Semester 2,Principles of Management,Question Paper,Student_209,2026-03-09
+CN0408,MCA,Master of Computer Applications,Year 2,Semester 4,Machine Learning,Question Paper,Student_040,2026-03-09
+CN0108,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Computer Fundamentals,PDF Notes,Student_087,2026-03-10
+CN0831,MBA,Master of Business Administration,Year 2,Semester 3,Marketing Management,Question Paper,Student_089,2026-03-10
+CN0444,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,PPT,Student_193,2026-03-11
+CN0038,BBA,Bachelor of Business Administration,Year 3,Semester 6,Entrepreneurship,PPT,Student_151,2026-03-11
+CN0360,BBA,Bachelor of Business Administration,Year 2,Semester 3,Organisational Behaviour,Assignment,Student_012,2026-03-13
+CN1175,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PPT,Student_161,2026-03-15
+CN0453,MCom,Master of Commerce,Year 1,Semester 2,Research Methodology,Question Paper,Student_240,2026-03-16
+CN0191,MBA,Master of Business Administration,Year 1,Semester 1,Business Analytics,Question Paper,Student_040,2026-03-16
+CN0405,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Economics,Question Paper,Student_238,2026-03-17
+CN0949,MCom,Master of Commerce,Year 3,Semester 5,Financial Markets,PDF Notes,Student_043,2026-03-18
+CN0909,MCA,Master of Computer Applications,Year 1,Semester 1,Machine Learning,PDF Notes,Student_082,2026-03-18
+CN0507,BBA,Bachelor of Business Administration,Year 2,Semester 4,Accounting,PDF Notes,Student_098,2026-03-18
+CN0287,MCom,Master of Commerce,Year 2,Semester 3,Corporate Finance,PPT,Student_021,2026-03-19
+CN0094,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,Question Paper,Student_072,2026-03-20
+CN0680,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,PPT,Student_148,2026-03-21
+CN0846,BCom,Bachelor of Commerce,Year 2,Semester 4,Auditing,Assignment,Student_051,2026-03-22
+CN0367,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,Study Guide,Student_211,2026-03-23
+CN0143,MBA,Master of Business Administration,Year 1,Semester 1,Marketing Management,Study Guide,Student_027,2026-03-23
+CN0376,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_063,2026-03-25
+CN0447,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,Study Guide,Student_150,2026-03-25
+CN0971,MBA,Master of Business Administration,Year 2,Semester 4,Business Communication,PDF Notes,Student_202,2026-03-25
+CN0256,MBA,Master of Business Administration,Year 2,Semester 4,Strategic Management,Assignment,Student_023,2026-03-26
+CN0452,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,PPT,Student_070,2026-03-26
+CN0411,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Java Programming,Question Paper,Student_216,2026-03-27
+CN1181,BA,Bachelor of Arts,Year 2,Semester 3,Political Science,Assignment,Student_100,2026-03-28
+CN0726,BSc,Bachelor of Science,Year 2,Semester 4,Environmental Science,Study Guide,Student_019,2026-03-28
+CN0939,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,PPT,Student_164,2026-03-30
+CN0236,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Data Structures,Question Paper,Student_158,2026-03-30
+CN0756,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,Study Guide,Student_164,2026-03-30
+CN0400,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PDF Notes,Student_157,2026-03-31
+CN1096,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,Question Paper,Student_194,2026-04-01
+CN1074,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Data Structures,Study Guide,Student_171,2026-04-01
+CN1100,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Economics,PDF Notes,Student_212,2026-04-02
+CN0716,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,Question Paper,Student_008,2026-04-02
+CN0575,MCA,Master of Computer Applications,Year 2,Semester 4,Web Technologies,PDF Notes,Student_104,2026-04-02
+CN0516,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,PDF Notes,Student_026,2026-04-03
+CN0201,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,Assignment,Student_008,2026-04-03
+CN0509,BSc,Bachelor of Science,Year 1,Semester 1,Environmental Science,PDF Notes,Student_044,2026-04-03
+CN0280,MCom,Master of Commerce,Year 2,Semester 3,Advanced Accounting,Assignment,Student_077,2026-04-03
+CN0985,BBA,Bachelor of Business Administration,Year 2,Semester 3,Entrepreneurship,PDF Notes,Student_042,2026-04-04
+CN0956,BBA,Bachelor of Business Administration,Year 1,Semester 2,Principles of Management,Question Paper,Student_060,2026-04-04
+CN0802,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Question Paper,Student_129,2026-04-07
+CN0918,MCA,Master of Computer Applications,Year 2,Semester 4,Database Management Systems,Question Paper,Student_019,2026-04-07
+CN0037,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Web Development,PDF Notes,Student_200,2026-04-07
+CN0564,BCom,Bachelor of Commerce,Year 2,Semester 3,Cost Accounting,Assignment,Student_204,2026-04-08
+CN1186,MCA,Master of Computer Applications,Year 2,Semester 4,Software Engineering,Question Paper,Student_129,2026-04-08
+CN1024,BA,Bachelor of Arts,Year 1,Semester 1,Research Methods,Question Paper,Student_066,2026-04-09
+CN1076,MBA,Master of Business Administration,Year 2,Semester 4,Business Analytics,Study Guide,Student_165,2026-04-09
+CN0545,MCA,Master of Computer Applications,Year 1,Semester 2,Computer Networks,Assignment,Student_038,2026-04-09
+CN0672,BBA,Bachelor of Business Administration,Year 2,Semester 4,Organisational Behaviour,PPT,Student_116,2026-04-12
+CN0582,MBA,Master of Business Administration,Year 2,Semester 3,Marketing Management,Question Paper,Student_220,2026-04-13
+CN0307,MBA,Master of Business Administration,Year 1,Semester 1,Marketing Management,PDF Notes,Student_232,2026-04-14
+CN0838,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,Question Paper,Student_189,2026-04-14
+CN0685,MCom,Master of Commerce,Year 2,Semester 4,Financial Markets,PDF Notes,Student_005,2026-04-14
+CN0836,BSc,Bachelor of Science,Year 1,Semester 2,Physics,PDF Notes,Student_139,2026-04-15
+CN0285,BBA,Bachelor of Business Administration,Year 2,Semester 3,Accounting,Question Paper,Student_169,2026-04-15
+CN1130,BCom,Bachelor of Commerce,Year 3,Semester 6,Business Law,PPT,Student_044,2026-04-15
+CN0689,BA,Bachelor of Arts,Year 3,Semester 6,Media Studies,PDF Notes,Student_124,2026-04-16
+CN0262,MBA,Master of Business Administration,Year 1,Semester 2,Human Resource Management,Assignment,Student_041,2026-04-16
+CN0180,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,Assignment,Student_235,2026-04-17
+CN0585,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,PPT,Student_136,2026-04-17
+CN0924,BCA,Bachelor of Computer Applications,Year 3,Semester 6,C Programming,Study Guide,Student_212,2026-04-19
+CN0463,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,PDF Notes,Student_250,2026-04-19
+CN0932,BBA,Bachelor of Business Administration,Year 3,Semester 5,Organisational Behaviour,PPT,Student_067,2026-04-20
+CN0830,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Networks,PPT,Student_164,2026-04-20
+CN0740,BCom,Bachelor of Commerce,Year 1,Semester 1,Income Tax,Study Guide,Student_235,2026-04-21
+CN0247,BA,Bachelor of Arts,Year 3,Semester 6,Political Science,PDF Notes,Student_178,2026-04-21
+CN0111,MBA,Master of Business Administration,Year 2,Semester 3,Strategic Management,PPT,Student_216,2026-04-21
+CN0249,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Study Guide,Student_167,2026-04-22
+CN0848,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Fundamentals,Assignment,Student_107,2026-04-22
+CN0904,MCA,Master of Computer Applications,Year 2,Semester 3,Machine Learning,Assignment,Student_194,2026-04-22
+CN0384,MCA,Master of Computer Applications,Year 1,Semester 2,Machine Learning,PDF Notes,Student_182,2026-04-23
+CN0324,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Networks,PDF Notes,Student_085,2026-04-23
+CN1141,BCom,Bachelor of Commerce,Year 1,Semester 1,Income Tax,PDF Notes,Student_024,2026-04-24
+CN0993,BSc,Bachelor of Science,Year 1,Semester 1,Scientific Computing,Question Paper,Student_192,2026-04-26
+CN0638,MBA,Master of Business Administration,Year 3,Semester 6,Financial Management,Question Paper,Student_175,2026-04-26
+CN0174,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_175,2026-04-27
+CN0389,BCom,Bachelor of Commerce,Year 2,Semester 4,Corporate Accounting,Question Paper,Student_157,2026-04-28
+CN0267,BCA,Bachelor of Computer Applications,Year 3,Semester 6,Web Development,Question Paper,Student_062,2026-04-28
+CN0275,MBA,Master of Business Administration,Year 2,Semester 4,Business Analytics,PDF Notes,Student_062,2026-04-29
+CN0079,BBA,Bachelor of Business Administration,Year 2,Semester 3,Organisational Behaviour,Assignment,Student_096,2026-04-30
+CN0023,MBA,Master of Business Administration,Year 2,Semester 4,Financial Management,PDF Notes,Student_225,2026-05-01
+CN0783,BSc,Bachelor of Science,Year 2,Semester 4,Data Analytics,Assignment,Student_201,2026-05-01
+CN0181,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,Assignment,Student_067,2026-05-01
+CN0235,BA,Bachelor of Arts,Year 1,Semester 1,Sociology,Assignment,Student_206,2026-05-01
+CN1086,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,Study Guide,Student_222,2026-05-02
+CN0515,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,PPT,Student_031,2026-05-02
+CN0304,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_121,2026-05-02
+CN1055,MBA,Master of Business Administration,Year 3,Semester 5,Human Resource Management,PPT,Student_222,2026-05-03
+CN0407,BCom,Bachelor of Commerce,Year 2,Semester 4,Corporate Accounting,Question Paper,Student_021,2026-05-03
+CN1042,MBA,Master of Business Administration,Year 1,Semester 2,Marketing Management,PDF Notes,Student_056,2026-05-03
+CN0008,BCom,Bachelor of Commerce,Year 1,Semester 1,Income Tax,Question Paper,Student_002,2026-05-05
+CN0216,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,Assignment,Student_102,2026-05-05
+CN0332,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,Assignment,Student_086,2026-05-06
+CN1062,BCom,Bachelor of Commerce,Year 2,Semester 4,Corporate Accounting,Assignment,Student_053,2026-05-06
+CN0381,BCom,Bachelor of Commerce,Year 3,Semester 5,Auditing,Question Paper,Student_187,2026-05-06
+CN0423,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,PDF Notes,Student_185,2026-05-06
+CN1121,MBA,Master of Business Administration,Year 1,Semester 1,Business Communication,PDF Notes,Student_065,2026-05-08
+CN0769,BCom,Bachelor of Commerce,Year 1,Semester 1,Income Tax,PDF Notes,Student_127,2026-05-08
+CN1090,MCom,Master of Commerce,Year 2,Semester 4,Research Methodology,PPT,Student_110,2026-05-09
+CN1117,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,Study Guide,Student_029,2026-05-10
+CN1126,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,PDF Notes,Student_116,2026-05-11
+CN1000,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,Study Guide,Student_219,2026-05-13
+CN0604,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Statistics,PDF Notes,Student_180,2026-05-14
+CN0684,MCA,Master of Computer Applications,Year 3,Semester 6,Operating Systems,PPT,Student_197,2026-05-14
+CN0075,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,PDF Notes,Student_231,2026-05-15
+CN1179,BBA,Bachelor of Business Administration,Year 1,Semester 2,Entrepreneurship,PPT,Student_095,2026-05-15
+CN0112,BSc,Bachelor of Science,Year 2,Semester 3,Chemistry,Assignment,Student_118,2026-05-15
+CN0253,MCA,Master of Computer Applications,Year 2,Semester 4,Machine Learning,PDF Notes,Student_086,2026-05-15
+CN0778,BSc,Bachelor of Science,Year 1,Semester 1,Physics,Question Paper,Student_147,2026-05-16
+CN0676,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Statistics,Assignment,Student_127,2026-05-16
+CN0758,MCA,Master of Computer Applications,Year 2,Semester 4,Data Structures,Study Guide,Student_005,2026-05-16
+CN0615,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,Study Guide,Student_105,2026-05-17
+CN0362,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,PDF Notes,Student_192,2026-05-18
+CN0052,BBA,Bachelor of Business Administration,Year 1,Semester 2,Principles of Management,Study Guide,Student_035,2026-05-18
+CN0225,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,Study Guide,Student_112,2026-05-18
+CN0425,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,PDF Notes,Student_164,2026-05-19
+CN0864,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,Question Paper,Student_052,2026-05-19
+CN0396,BSc,Bachelor of Science,Year 2,Semester 4,Scientific Computing,PPT,Student_050,2026-05-20
+CN0991,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,Question Paper,Student_196,2026-05-21
+CN0243,MCom,Master of Commerce,Year 1,Semester 1,International Business,PPT,Student_046,2026-05-22
+CN1038,BSc,Bachelor of Science,Year 3,Semester 5,Environmental Science,Assignment,Student_060,2026-05-22
+CN0938,BA,Bachelor of Arts,Year 2,Semester 4,Political Science,PDF Notes,Student_010,2026-05-22
+CN0855,BCom,Bachelor of Commerce,Year 1,Semester 1,Cost Accounting,Assignment,Student_067,2026-05-22
+CN0006,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,Assignment,Student_110,2026-05-23
+CN0766,MCA,Master of Computer Applications,Year 1,Semester 1,Operating Systems,PPT,Student_040,2026-05-23
+CN0706,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,PPT,Student_090,2026-05-26
+CN0834,BSc,Bachelor of Science,Year 3,Semester 6,Chemistry,PPT,Student_247,2026-05-27
+CN0126,BCom,Bachelor of Commerce,Year 2,Semester 4,Auditing,Question Paper,Student_080,2026-05-27
+CN1146,MCA,Master of Computer Applications,Year 3,Semester 5,Software Engineering,PDF Notes,Student_190,2026-05-28
+CN0375,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Mathematics,Question Paper,Student_105,2026-05-29
+CN0156,BBA,Bachelor of Business Administration,Year 2,Semester 4,Principles of Management,PPT,Student_053,2026-05-29
+CN0652,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,PPT,Student_085,2026-05-29
+CN0849,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Networks,PDF Notes,Student_123,2026-05-30
+CN0643,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Statistics,PDF Notes,Student_078,2026-05-30
+CN0397,BCom,Bachelor of Commerce,Year 3,Semester 5,Financial Accounting,PDF Notes,Student_150,2026-05-31
+CN0633,BSc,Bachelor of Science,Year 1,Semester 1,Chemistry,PDF Notes,Student_081,2026-06-12
+CN0912,BCom,Bachelor of Commerce,Year 3,Semester 6,Auditing,PDF Notes,Student_061,2026-06-13
+CN0617,BSc,Bachelor of Science,Year 1,Semester 1,Physics,Question Paper,Student_166,2026-06-14
+CN0995,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,Question Paper,Student_215,2026-06-21
+CN0342,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_107,2026-06-23
+CN0388,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,Question Paper,Student_146,2026-06-23
+CN1177,BBA,Bachelor of Business Administration,Year 2,Semester 4,Accounting,PPT,Student_029,2026-06-23
+CN0115,BBA,Bachelor of Business Administration,Year 1,Semester 1,Entrepreneurship,PDF Notes,Student_028,2026-06-24
+CN0122,BA,Bachelor of Arts,Year 1,Semester 1,Political Science,PDF Notes,Student_225,2026-06-26
+CN0018,BBA,Bachelor of Business Administration,Year 1,Semester 1,Marketing,Question Paper,Student_166,2026-06-29
+CN0361,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,PPT,Student_006,2026-07-03
+CN0165,MBA,Master of Business Administration,Year 2,Semester 4,Human Resource Management,Question Paper,Student_044,2026-07-03
+CN0226,BBA,Bachelor of Business Administration,Year 1,Semester 1,Principles of Management,PDF Notes,Student_052,2026-07-03
+CN0947,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,PPT,Student_019,2026-07-04
+CN0594,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,PDF Notes,Student_220,2026-07-04
+CN0898,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,PPT,Student_044,2026-07-06
+CN0562,MCA,Master of Computer Applications,Year 3,Semester 5,Machine Learning,PDF Notes,Student_037,2026-07-07
+CN0653,MBA,Master of Business Administration,Year 2,Semester 3,Business Communication,PPT,Student_176,2026-07-08
+CN1021,BCom,Bachelor of Commerce,Year 3,Semester 6,Corporate Accounting,Question Paper,Student_192,2026-07-09
+CN0475,MCom,Master of Commerce,Year 2,Semester 3,Advanced Accounting,Question Paper,Student_141,2026-07-10
+CN0626,BA,Bachelor of Arts,Year 1,Semester 1,Sociology,PPT,Student_219,2026-07-10
+CN1104,BBA,Bachelor of Business Administration,Year 3,Semester 6,Entrepreneurship,Assignment,Student_184,2026-07-10
+CN0711,MBA,Master of Business Administration,Year 2,Semester 4,Business Communication,PDF Notes,Student_213,2026-07-11
+CN0460,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PPT,Student_156,2026-07-12
+CN1139,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Mathematics,Question Paper,Student_018,2026-07-12
+CN0870,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,PDF Notes,Student_197,2026-07-15
+CN0406,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,Question Paper,Student_008,2026-07-16
+CN0350,BSc,Bachelor of Science,Year 1,Semester 1,Mathematics,Study Guide,Student_231,2026-07-16
+CN0365,BCom,Bachelor of Commerce,Year 2,Semester 3,Corporate Accounting,Question Paper,Student_110,2026-07-16
+CN0813,MBA,Master of Business Administration,Year 1,Semester 1,Financial Management,PDF Notes,Student_059,2026-07-18
+CN0416,MCom,Master of Commerce,Year 3,Semester 5,Financial Markets,PDF Notes,Student_147,2026-07-21
+CN1001,BA,Bachelor of Arts,Year 1,Semester 1,English Literature,Question Paper,Student_160,2026-07-21
+CN0889,BCom,Bachelor of Commerce,Year 1,Semester 2,Corporate Accounting,Assignment,Student_152,2026-07-22
+CN0543,BBA,Bachelor of Business Administration,Year 1,Semester 2,Business Economics,Assignment,Student_182,2026-07-22
+CN0448,MBA,Master of Business Administration,Year 1,Semester 2,Operations Management,Question Paper,Student_239,2026-07-22
+CN0537,BSc,Bachelor of Science,Year 1,Semester 1,Chemistry,Study Guide,Student_035,2026-07-23
+CN0683,BSc,Bachelor of Science,Year 2,Semester 4,Mathematics,Assignment,Student_200,2026-07-23
+CN1173,BCom,Bachelor of Commerce,Year 1,Semester 2,Auditing,PDF Notes,Student_003,2026-07-24
+CN0213,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,PDF Notes,Student_199,2026-07-25
+CN1118,MCom,Master of Commerce,Year 2,Semester 4,Corporate Finance,Assignment,Student_053,2026-07-25
+CN0089,MCA,Master of Computer Applications,Year 2,Semester 3,Software Engineering,PPT,Student_085,2026-07-25
+CN1056,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Web Development,PDF Notes,Student_205,2026-07-26
+CN0040,BCom,Bachelor of Commerce,Year 1,Semester 2,Auditing,PDF Notes,Student_017,2026-07-26
+CN0964,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,PDF Notes,Student_242,2026-07-27
+CN0240,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,Question Paper,Student_210,2026-07-27
+CN0749,BA,Bachelor of Arts,Year 1,Semester 1,Introduction to Psychology,Question Paper,Student_228,2026-07-29
+CN0798,BA,Bachelor of Arts,Year 1,Semester 2,Sociology,PDF Notes,Student_055,2026-07-29
+CN0317,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Mathematics,PDF Notes,Student_068,2026-07-29
+CN1052,MCom,Master of Commerce,Year 1,Semester 1,Financial Markets,PDF Notes,Student_212,2026-07-31
+CN0670,MBA,Master of Business Administration,Year 2,Semester 4,Business Analytics,PDF Notes,Student_045,2026-08-01
+CN0675,MBA,Master of Business Administration,Year 3,Semester 6,Strategic Management,Assignment,Student_233,2026-08-01
+CN0418,MCA,Master of Computer Applications,Year 2,Semester 4,Data Structures,Question Paper,Student_047,2026-08-01
+CN0150,MCA,Master of Computer Applications,Year 3,Semester 5,Data Structures,PPT,Student_071,2026-08-01
+CN0579,MBA,Master of Business Administration,Year 1,Semester 1,Strategic Management,PDF Notes,Student_105,2026-08-02
+CN0992,BSc,Bachelor of Science,Year 1,Semester 1,Chemistry,Study Guide,Student_215,2026-08-04
+CN0776,MCom,Master of Commerce,Year 1,Semester 1,International Business,Question Paper,Student_045,2026-08-04
+CN0028,BCom,Bachelor of Commerce,Year 3,Semester 5,Business Mathematics,PDF Notes,Student_006,2026-08-07
+CN0193,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,PDF Notes,Student_210,2026-08-08
+CN0815,MBA,Master of Business Administration,Year 3,Semester 5,Strategic Management,Assignment,Student_193,2026-08-10
+CN0352,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Data Structures,Question Paper,Student_154,2026-08-12
+CN0364,MCA,Master of Computer Applications,Year 1,Semester 2,Python Programming,Study Guide,Student_002,2026-08-13
+CN0391,BBA,Bachelor of Business Administration,Year 2,Semester 3,Business Economics,Question Paper,Student_207,2026-08-14
+CN0395,MCom,Master of Commerce,Year 2,Semester 3,Tax Planning,PDF Notes,Student_240,2026-08-16
+CN1159,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Database Systems,PDF Notes,Student_158,2026-08-16
+CN0017,MBA,Master of Business Administration,Year 1,Semester 1,Business Analytics,PDF Notes,Student_181,2026-08-17
+CN0529,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,Assignment,Student_131,2026-08-17
+CN1191,BCom,Bachelor of Commerce,Year 2,Semester 4,Corporate Accounting,PDF Notes,Student_077,2026-08-18
+CN0650,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Statistics,Question Paper,Student_110,2026-08-20
+CN0905,BCom,Bachelor of Commerce,Year 1,Semester 1,Business Mathematics,PDF Notes,Student_149,2026-08-21
+CN0539,BA,Bachelor of Arts,Year 2,Semester 3,Introduction to Psychology,Assignment,Student_104,2026-08-22
+CN0655,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Data Structures,Question Paper,Student_013,2026-08-23
+CN0109,MBA,Master of Business Administration,Year 1,Semester 2,Strategic Management,Assignment,Student_054,2026-08-24
+CN0402,BCom,Bachelor of Commerce,Year 3,Semester 5,Cost Accounting,PPT,Student_147,2026-08-24
+CN1045,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,Question Paper,Student_093,2026-08-25
+CN0336,MCA,Master of Computer Applications,Year 1,Semester 1,Database Management Systems,PDF Notes,Student_095,2026-08-27
+CN1150,MCA,Master of Computer Applications,Year 3,Semester 5,Data Structures,PDF Notes,Student_083,2026-08-29
+CN0106,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Statistics,PDF Notes,Student_026,2026-08-30
+CN0868,MBA,Master of Business Administration,Year 1,Semester 2,Business Analytics,PDF Notes,Student_242,2026-08-31
+CN0153,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,PPT,Student_153,2026-08-31
+CN0812,BCA,Bachelor of Computer Applications,Year 1,Semester 2,C Programming,PDF Notes,Student_233,2026-09-01
+CN1015,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Computer Fundamentals,PPT,Student_031,2026-09-01
+CN0841,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_124,2026-09-02
+CN0272,MCom,Master of Commerce,Year 1,Semester 1,Financial Markets,PPT,Student_178,2026-09-02
+CN0188,MCA,Master of Computer Applications,Year 1,Semester 2,Machine Learning,Study Guide,Student_099,2026-09-02
+CN0123,BA,Bachelor of Arts,Year 1,Semester 1,Media Studies,Question Paper,Student_228,2026-09-03
+CN0795,BBA,Bachelor of Business Administration,Year 1,Semester 2,Accounting,Assignment,Student_117,2026-09-04
+CN0055,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Database Systems,Question Paper,Student_200,2026-09-05
+CN0158,BCom,Bachelor of Commerce,Year 1,Semester 1,Corporate Accounting,Question Paper,Student_180,2026-09-06
+CN0289,BBA,Bachelor of Business Administration,Year 2,Semester 4,Principles of Management,PPT,Student_243,2026-09-06
+CN0432,MCA,Master of Computer Applications,Year 2,Semester 4,Operating Systems,PPT,Student_202,2026-09-07
+CN0887,MCA,Master of Computer Applications,Year 1,Semester 2,Operating Systems,PDF Notes,Student_163,2026-09-10
+CN1196,MCA,Master of Computer Applications,Year 1,Semester 1,Data Structures,PDF Notes,Student_246,2026-09-10
+CN1111,BCom,Bachelor of Commerce,Year 3,Semester 5,Financial Accounting,PDF Notes,Student_102,2026-09-11
+CN0067,MCA,Master of Computer Applications,Year 2,Semester 4,Web Technologies,Question Paper,Student_205,2026-09-13
+CN1103,MCA,Master of Computer Applications,Year 1,Semester 1,Python Programming,Study Guide,Student_032,2026-09-17
+CN0753,BSc,Bachelor of Science,Year 1,Semester 2,Physics,PPT,Student_121,2026-09-17
+CN0551,MCom,Master of Commerce,Year 3,Semester 5,Research Methodology,PPT,Student_086,2026-09-17
+CN0474,MBA,Master of Business Administration,Year 2,Semester 3,Business Analytics,Assignment,Student_041,2026-09-17
+CN0338,BSc,Bachelor of Science,Year 2,Semester 4,Mathematics,Assignment,Student_079,2026-09-19
+CN0220,MCA,Master of Computer Applications,Year 3,Semester 5,Database Management Systems,Study Guide,Student_039,2026-09-22
+CN0022,BCA,Bachelor of Computer Applications,Year 2,Semester 3,C Programming,PPT,Student_202,2026-09-23
+CN0014,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,PPT,Student_039,2026-09-24
+CN0176,BSc,Bachelor of Science,Year 1,Semester 2,Physics,PDF Notes,Student_035,2026-09-24
+CN0923,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,Question Paper,Student_084,2026-09-25
+CN0214,MBA,Master of Business Administration,Year 1,Semester 2,Business Communication,Question Paper,Student_131,2026-09-26
+CN0883,BBA,Bachelor of Business Administration,Year 2,Semester 3,Principles of Management,Assignment,Student_154,2026-09-27
+CN0578,MBA,Master of Business Administration,Year 1,Semester 2,Business Analytics,PDF Notes,Student_053,2026-09-29
+CN0911,BSc,Bachelor of Science,Year 1,Semester 1,Environmental Science,PDF Notes,Student_090,2026-09-30
+CN0374,BSc,Bachelor of Science,Year 3,Semester 5,Physics,Assignment,Student_013,2026-10-01
+CN0351,MCA,Master of Computer Applications,Year 3,Semester 6,Python Programming,PDF Notes,Student_171,2026-10-04
+CN0074,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,PPT,Student_070,2026-10-04
+CN0049,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Law,PPT,Student_193,2026-10-05
+CN0059,BCA,Bachelor of Computer Applications,Year 2,Semester 4,C Programming,PPT,Student_235,2026-10-05
+CN0229,BBA,Bachelor of Business Administration,Year 3,Semester 6,Entrepreneurship,PDF Notes,Student_118,2026-10-05
+CN0757,BA,Bachelor of Arts,Year 3,Semester 6,Sociology,Assignment,Student_218,2026-10-06
+CN0882,BCom,Bachelor of Commerce,Year 1,Semester 1,Cost Accounting,Study Guide,Student_180,2026-10-09
+CN0026,MCom,Master of Commerce,Year 1,Semester 1,International Business,PPT,Student_227,2026-10-09
+CN0167,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Economics,PDF Notes,Student_077,2026-10-09
+CN0999,MBA,Master of Business Administration,Year 1,Semester 1,Human Resource Management,PPT,Student_212,2026-10-14
+CN0021,BBA,Bachelor of Business Administration,Year 1,Semester 1,Marketing,Assignment,Student_017,2026-10-15
+CN0142,MCA,Master of Computer Applications,Year 2,Semester 3,Database Management Systems,PPT,Student_221,2026-10-16
+CN1165,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Statistics,PDF Notes,Student_240,2026-10-16
+CN0152,BSc,Bachelor of Science,Year 2,Semester 3,Statistics,PDF Notes,Student_052,2026-10-17
+CN0058,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,PPT,Student_037,2026-10-18
+CN1112,MBA,Master of Business Administration,Year 3,Semester 6,Marketing Management,PDF Notes,Student_105,2026-10-19
+CN0431,MBA,Master of Business Administration,Year 3,Semester 5,Business Communication,Study Guide,Student_057,2026-10-19
+CN0211,BA,Bachelor of Arts,Year 2,Semester 3,Research Methods,PDF Notes,Student_220,2026-10-19
+CN0825,BCA,Bachelor of Computer Applications,Year 1,Semester 1,C Programming,PPT,Student_145,2026-10-20
+CN0946,MCA,Master of Computer Applications,Year 2,Semester 4,Operating Systems,Question Paper,Student_023,2026-10-21
+CN0899,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Question Paper,Student_193,2026-10-21
+CN0036,MCA,Master of Computer Applications,Year 1,Semester 1,Python Programming,Study Guide,Student_185,2026-10-24
+CN0357,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Web Development,Study Guide,Student_228,2026-10-24
+CN0644,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Computer Networks,PDF Notes,Student_113,2026-10-24
+CN0522,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Database Systems,PPT,Student_216,2026-10-24
+CN0005,BCom,Bachelor of Commerce,Year 2,Semester 3,Corporate Accounting,PPT,Student_020,2026-10-25
+CN0555,BBA,Bachelor of Business Administration,Year 2,Semester 3,Marketing,PPT,Student_180,2026-10-26
+CN0016,BCom,Bachelor of Commerce,Year 1,Semester 2,Business Mathematics,Question Paper,Student_198,2026-10-27
+CN0259,MBA,Master of Business Administration,Year 2,Semester 4,Strategic Management,PDF Notes,Student_025,2026-10-27
+CN1029,MBA,Master of Business Administration,Year 1,Semester 1,Operations Management,PDF Notes,Student_226,2026-10-27
+CN0896,BA,Bachelor of Arts,Year 3,Semester 6,English Literature,PPT,Student_154,2026-10-27
+CN1133,MCA,Master of Computer Applications,Year 1,Semester 2,Database Management Systems,PDF Notes,Student_112,2026-10-31
+CN0730,MBA,Master of Business Administration,Year 1,Semester 1,Strategic Management,PDF Notes,Student_019,2026-10-31
+CN0534,MCA,Master of Computer Applications,Year 1,Semester 1,Software Engineering,PPT,Student_041,2026-11-01
+CN0674,MCA,Master of Computer Applications,Year 2,Semester 3,Data Structures,PPT,Student_126,2026-11-01
+CN1101,BBA,Bachelor of Business Administration,Year 1,Semester 2,Organisational Behaviour,Study Guide,Student_177,2026-11-01
+CN0764,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,Study Guide,Student_104,2026-11-01
+CN0901,BA,Bachelor of Arts,Year 1,Semester 2,Media Studies,Assignment,Student_167,2026-11-02
+CN1125,BSc,Bachelor of Science,Year 1,Semester 2,Data Analytics,PPT,Student_250,2026-11-02
+CN0777,BBA,Bachelor of Business Administration,Year 1,Semester 2,Marketing,PPT,Student_010,2026-11-03
+CN0390,MCA,Master of Computer Applications,Year 2,Semester 3,Python Programming,PDF Notes,Student_219,2026-11-03
+CN0291,BCom,Bachelor of Commerce,Year 2,Semester 3,Income Tax,PDF Notes,Student_039,2026-11-03
+CN0857,BCA,Bachelor of Computer Applications,Year 2,Semester 4,Computer Fundamentals,Study Guide,Student_162,2026-11-04
+CN0664,BCom,Bachelor of Commerce,Year 3,Semester 5,Business Law,PDF Notes,Student_237,2026-11-04
+CN0678,MBA,Master of Business Administration,Year 1,Semester 2,Operations Management,PDF Notes,Student_089,2026-11-04
+CN0817,BBA,Bachelor of Business Administration,Year 1,Semester 1,Marketing,PDF Notes,Student_248,2026-11-05
+CN0819,MBA,Master of Business Administration,Year 2,Semester 4,Operations Management,PDF Notes,Student_062,2026-11-05
+CN0171,BSc,Bachelor of Science,Year 3,Semester 6,Scientific Computing,Assignment,Student_059,2026-11-05
+CN1178,BBA,Bachelor of Business Administration,Year 3,Semester 5,Entrepreneurship,PDF Notes,Student_234,2026-11-06
+CN0691,BBA,Bachelor of Business Administration,Year 2,Semester 4,Business Economics,PDF Notes,Student_097,2026-11-06
+CN1119,BCom,Bachelor of Commerce,Year 1,Semester 1,Corporate Accounting,Question Paper,Student_083,2026-11-06
+CN0003,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Web Development,Assignment,Student_158,2026-11-07
+CN0888,BCA,Bachelor of Computer Applications,Year 2,Semester 4,C Programming,PDF Notes,Student_018,2026-11-07
+CN0601,BSc,Bachelor of Science,Year 1,Semester 1,Chemistry,PDF Notes,Student_207,2026-11-08
+CN0931,BBA,Bachelor of Business Administration,Year 2,Semester 4,Organisational Behaviour,Assignment,Student_030,2026-11-08
+CN0518,MCA,Master of Computer Applications,Year 2,Semester 3,Data Structures,Question Paper,Student_149,2026-11-08
+CN1122,MBA,Master of Business Administration,Year 2,Semester 3,Human Resource Management,PDF Notes,Student_143,2026-11-08
+CN1079,MCA,Master of Computer Applications,Year 2,Semester 3,Data Structures,Question Paper,Student_128,2026-11-11
+CN0449,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Java Programming,PPT,Student_051,2026-11-11
+CN0265,BCA,Bachelor of Computer Applications,Year 2,Semester 4,C Programming,Assignment,Student_187,2026-11-12
+CN0096,BCom,Bachelor of Commerce,Year 3,Semester 5,Cost Accounting,Question Paper,Student_243,2026-11-12
+CN0296,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Computer Fundamentals,Assignment,Student_241,2026-11-13
+CN0326,MCA,Master of Computer Applications,Year 3,Semester 5,Data Structures,PDF Notes,Student_067,2026-11-13
+CN0101,MCA,Master of Computer Applications,Year 2,Semester 3,Machine Learning,Question Paper,Student_133,2026-11-13
+CN0553,MBA,Master of Business Administration,Year 2,Semester 3,Business Communication,PDF Notes,Student_153,2026-11-13
+CN0046,MCom,Master of Commerce,Year 2,Semester 4,Tax Planning,PPT,Student_242,2026-11-13
+CN0737,MCA,Master of Computer Applications,Year 3,Semester 5,Software Engineering,PDF Notes,Student_073,2026-11-14
+CN0933,BCom,Bachelor of Commerce,Year 2,Semester 4,Business Mathematics,Question Paper,Student_027,2026-11-14
+CN0327,BCA,Bachelor of Computer Applications,Year 2,Semester 4,C Programming,PPT,Student_243,2026-11-15
+CN1097,BCom,Bachelor of Commerce,Year 2,Semester 4,Auditing,Question Paper,Student_009,2026-11-16
+CN0209,MCom,Master of Commerce,Year 3,Semester 5,Financial Markets,PDF Notes,Student_094,2026-11-16
+CN0661,BCom,Bachelor of Commerce,Year 1,Semester 1,Financial Accounting,PPT,Student_102,2026-11-17
+CN0221,BBA,Bachelor of Business Administration,Year 1,Semester 1,Business Statistics,PDF Notes,Student_016,2026-11-17
+CN0467,BSc,Bachelor of Science,Year 2,Semester 3,Environmental Science,PPT,Student_043,2026-11-18
+CN0975,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Computer Fundamentals,PDF Notes,Student_244,2026-11-19
+CN0547,MCA,Master of Computer Applications,Year 1,Semester 1,Computer Networks,Study Guide,Student_050,2026-11-19
+CN0217,BSc,Bachelor of Science,Year 2,Semester 3,Statistics,PPT,Student_218,2026-11-19
+CN1197,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Question Paper,Student_241,2026-11-19
+CN0308,BSc,Bachelor of Science,Year 3,Semester 5,Chemistry,Study Guide,Student_050,2026-11-19
+CN0419,BCA,Bachelor of Computer Applications,Year 1,Semester 1,Data Structures,Question Paper,Student_190,2026-11-20
+CN0223,BA,Bachelor of Arts,Year 3,Semester 6,Introduction to Psychology,Question Paper,Student_098,2026-11-20
+CN0045,BA,Bachelor of Arts,Year 1,Semester 1,Introduction to Psychology,Study Guide,Student_226,2026-11-20
+CN0178,BCom,Bachelor of Commerce,Year 2,Semester 3,Cost Accounting,PPT,Student_027,2026-11-20
+CN1051,BCA,Bachelor of Computer Applications,Year 1,Semester 2,Web Development,Question Paper,Student_064,2026-11-23
+CN1144,BCA,Bachelor of Computer Applications,Year 3,Semester 5,Web Development,Question Paper,Student_151,2026-11-24
+CN0636,MCA,Master of Computer Applications,Year 1,Semester 2,Data Structures,PDF Notes,Student_044,2026-11-24
+CN0134,MCA,Master of Computer Applications,Year 3,Semester 5,Software Engineering,PDF Notes,Student_229,2026-11-24
+CN0087,MBA,Master of Business Administration,Year 2,Semester 3,Financial Management,PDF Notes,Student_147,2026-11-24
+CN1102,BSc,Bachelor of Science,Year 2,Semester 3,Chemistry,Question Paper,Student_080,2026-11-24
+CN0053,MCom,Master of Commerce,Year 2,Semester 4,Research Methodology,PDF Notes,Student_199,2026-11-25
+CN0741,MCom,Master of Commerce,Year 2,Semester 4,Advanced Accounting,PDF Notes,Student_071,2026-11-25
+CN0679,BA,Bachelor of Arts,Year 3,Semester 5,Research Methods,Question Paper,Student_055,2026-11-26
+CN0569,MCA,Master of Computer Applications,Year 1,Semester 1,Web Technologies,Assignment,Student_078,2026-11-26
+CN1200,BCA,Bachelor of Computer Applications,Year 2,Semester 3,Database Systems,PPT,Student_105,2026-11-27

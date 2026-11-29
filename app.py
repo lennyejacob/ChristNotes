@@ -1,766 +1,436 @@
-
 import streamlit as st
 import pandas as pd
+import numpy as np
 import matplotlib.pyplot as plt
-import uuid
-from datetime import datetime
-from supabase import create_client
 
-# --------------------------------------------------
-# PAGE CONFIGURATION
-# --------------------------------------------------
+# ---------------------------------------------------------
+# CHRISTNOTES - Study Material Sharing Analytics Dashboard
+# Synthetic demonstration data; no real student records.
+# ---------------------------------------------------------
 
 st.set_page_config(
-    page_title="ChristNotes",
+    page_title="CHRISTNOTES | Analytics",
     page_icon="📚",
     layout="wide"
 )
 
-# --------------------------------------------------
-# CUSTOM CSS
-# --------------------------------------------------
+st.title("CHRISTNOTES")
+st.caption("Study Material Sharing Analytics | Synthetic demonstration data")
 
-st.markdown("""
-<style>
-.stApp {
-    background-color: #F3EBDD;
-    color: #2E1F1B;
-}
+DATA_FILE = "christnotes_data.csv"
 
-section[data-testid="stSidebar"] {
-    background-color: #6B2D3A;
-}
 
-section[data-testid="stSidebar"] * {
-    color: #FFFFFF !important;
-}
+@st.cache_data
+def load_data():
+    data = pd.read_csv(DATA_FILE)
+    data["upload_date"] = pd.to_datetime(data["upload_date"], errors="coerce")
+    data["month"] = data["upload_date"].dt.to_period("M").astype(str)
+    data["day_name"] = data["upload_date"].dt.day_name()
+    data["month_number"] = data["upload_date"].dt.month
+    data["is_exam_period"] = data["month_number"].isin([4, 5, 11])
+    return data
 
-h1, h2, h3 {
-    color: #6B2D3A;
-}
 
-div[data-testid="stMetric"] {
-    background-color: #EADBCB;
-    padding: 18px;
-    border-radius: 10px;
-}
+try:
+    df = load_data()
+except FileNotFoundError:
+    st.error(
+        "Could not find christnotes_data.csv. Keep the CSV file in the same "
+        "folder as app.py, then run the app again."
+    )
+    st.stop()
 
-.stTabs [data-baseweb="tab-list"] {
-    justify-content: center;
-    gap: 35px;
-}
+# ------------------------- SIDEBAR FILTERS -------------------------
+st.sidebar.header("Dashboard Filters")
+st.sidebar.caption("Filters apply to all four tabs.")
 
-.stTextInput input {
-    background-color: #F3EBDD;
-    border: 1px solid #C8A27E;
-    border-radius: 8px;
-}
+departments = sorted(df["department"].dropna().unique().tolist())
+selected_departments = st.sidebar.multiselect(
+    "Department", departments, default=departments
+)
 
-/* Global Button Styling */
-.stButton > button {
-    background-color: #6B2D3A;
-    color: white;
-    border-radius: 8px;
-    border: none;
-    height: 45px;
-    font-weight: 600;
-    letter-spacing: 0.3px;
-}
+available_after_department = df[
+    df["department"].isin(selected_departments)
+] if selected_departments else df.iloc[0:0]
 
-.stButton > button:hover {
-    background-color: #8A4654;
-    color: white;
-}
+academic_years = sorted(
+    available_after_department["academic_year"].dropna().unique().tolist()
+)
+selected_years = st.sidebar.multiselect(
+    "Academic Year", academic_years, default=academic_years
+)
 
-.block-container {
-    padding-top: 3rem;
-}
+available_after_year = available_after_department[
+    available_after_department["academic_year"].isin(selected_years)
+] if selected_years else available_after_department.iloc[0:0]
 
-/* -------------------------------------------------- */
-/* THE DUSTY ROSE PROFILE BOX FIX                     */
-/* -------------------------------------------------- */
+semesters = sorted(
+    available_after_year["semester"].dropna().unique().tolist(),
+    key=lambda x: int(x.split()[-1])
+)
+selected_semesters = st.sidebar.multiselect(
+    "Semester", semesters, default=semesters
+)
 
-/* 1. Color the outer wrapper of the sidebar container */
-section[data-testid="stSidebar"] div[data-testid="stVerticalBlockBorderWrapper"] {
-    background-color: #B98A84 !important;
-    border: 2px solid #B98A84 !important;
-    border-radius: 10px !important;
-}
+available_after_semester = available_after_year[
+    available_after_year["semester"].isin(selected_semesters)
+] if selected_semesters else available_after_year.iloc[0:0]
 
-/* 2. Strip the background from the immediate inner block so the color shows through */
-section[data-testid="stSidebar"] div[data-testid="stVerticalBlockBorderWrapper"] > div[data-testid="stVerticalBlock"] {
-    background-color: transparent !important;
-}
+subjects = sorted(
+    available_after_semester["subject"].dropna().unique().tolist()
+)
+selected_subjects = st.sidebar.multiselect(
+    "Subject", subjects, default=subjects
+)
 
-/* 3. Ensure the Logout button stays burgundy against the rose background */
-section[data-testid="stSidebar"] div[data-testid="stVerticalBlockBorderWrapper"] button {
-    background-color: #6B2D3A !important;
-    border: 1px solid rgba(255,255,255,0.3) !important;
-}
-</style>
-""", unsafe_allow_html=True)
+resource_types = sorted(df["resource_type"].dropna().unique().tolist())
+selected_types = st.sidebar.multiselect(
+    "Resource Type", resource_types, default=resource_types
+)
 
-# --------------------------------------------------
-# SUPABASE CONNECTION
-# --------------------------------------------------
+min_date = df["upload_date"].min().date()
+max_date = df["upload_date"].max().date()
+date_range = st.sidebar.date_input(
+    "Upload Date Range",
+    value=(min_date, max_date),
+    min_value=min_date,
+    max_value=max_date
+)
 
-def get_supabase():
-    return create_client(
-        st.secrets["SUPABASE_URL"],
-        st.secrets["SUPABASE_KEY"]
+if len(date_range) == 2:
+    start_date, end_date = date_range
+else:
+    start_date, end_date = min_date, max_date
+
+filtered = df[
+    df["department"].isin(selected_departments)
+    & df["academic_year"].isin(selected_years)
+    & df["semester"].isin(selected_semesters)
+    & df["subject"].isin(selected_subjects)
+    & df["resource_type"].isin(selected_types)
+    & (df["upload_date"].dt.date >= start_date)
+    & (df["upload_date"].dt.date <= end_date)
+].copy()
+
+st.sidebar.divider()
+st.sidebar.caption("All records are synthetic and created for this academic project.")
+
+if filtered.empty:
+    st.warning("No records match the selected filters. Try changing or clearing some filters.")
+    st.stop()
+
+# ------------------------- HELPER FUNCTIONS -------------------------
+def show_chart(fig):
+    st.pyplot(fig, use_container_width=True)
+    plt.close(fig)
+
+
+def percentage(part, whole):
+    return (part / whole * 100) if whole else 0
+
+
+def safe_change(current, previous):
+    if previous == 0:
+        return None
+    return ((current - previous) / previous) * 100
+
+
+# ------------------------- TABS -------------------------
+tab1, tab2, tab3, tab4 = st.tabs([
+    "Overview",
+    "Department Analytics",
+    "Subject & Semester Analytics",
+    "Trends & Insights"
+])
+
+# ========================= TAB 1: OVERVIEW =========================
+with tab1:
+    st.subheader("Platform Overview")
+    st.write("A snapshot of study-material sharing activity across the selected data.")
+
+    total_resources = len(filtered)
+    total_contributors = filtered["contributor_id"].nunique()
+    total_departments = filtered["department"].nunique()
+    total_subjects = filtered["subject"].nunique()
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Total Resources Shared", f"{total_resources:,}")
+    c2.metric("Student Contributors", f"{total_contributors:,}")
+    c3.metric("Departments", f"{total_departments:,}")
+    c4.metric("Subjects Covered", f"{total_subjects:,}")
+
+    left, right = st.columns(2)
+
+    with left:
+        st.markdown("**Monthly Sharing Activity**")
+        monthly = filtered.groupby("month").size().sort_index()
+        fig, ax = plt.subplots(figsize=(8, 4))
+        ax.plot(monthly.index, monthly.values, marker="o")
+        ax.set_xlabel("Month")
+        ax.set_ylabel("Number of resources")
+        ax.tick_params(axis="x", rotation=60)
+        ax.grid(True, alpha=0.3)
+        fig.tight_layout()
+        show_chart(fig)
+
+    with right:
+        st.markdown("**Resources by Type**")
+        type_counts = filtered["resource_type"].value_counts()
+        fig, ax = plt.subplots(figsize=(7, 4))
+        ax.pie(
+            type_counts.values,
+            labels=type_counts.index,
+            autopct="%1.1f%%",
+            startangle=90
+        )
+        ax.axis("equal")
+        fig.tight_layout()
+        show_chart(fig)
+
+    st.markdown("**Department-wise Contributions**")
+    dept_counts = filtered["department"].value_counts().sort_values()
+    fig, ax = plt.subplots(figsize=(9, 4))
+    ax.barh(dept_counts.index, dept_counts.values)
+    ax.set_xlabel("Number of resources")
+    ax.set_ylabel("Department")
+    ax.grid(axis="x", alpha=0.3)
+    fig.tight_layout()
+    show_chart(fig)
+
+    st.markdown("**Monthly Activity Summary**")
+    summary = monthly.rename("resources_shared").reset_index()
+    summary.columns = ["Month", "Resources Shared"]
+    st.dataframe(summary, use_container_width=True, hide_index=True)
+
+
+# ====================== TAB 2: DEPARTMENT ANALYTICS ======================
+with tab2:
+    st.subheader("Department Analytics")
+    st.write("Compare contribution levels and resource-sharing patterns across departments.")
+
+    dept_summary = (
+        filtered.groupby("department")
+        .agg(
+            resources_shared=("resource_id", "count"),
+            contributors=("contributor_id", "nunique"),
+            subjects=("subject", "nunique")
+        )
+        .sort_values("resources_shared", ascending=False)
     )
 
-if "supabase" not in st.session_state:
-    st.session_state.supabase = get_supabase()
+    left, right = st.columns(2)
 
-sb = st.session_state.supabase
+    with left:
+        st.markdown("**Resources Shared by Department**")
+        fig, ax = plt.subplots(figsize=(8, 5))
+        plot_data = dept_summary["resources_shared"].sort_values()
+        ax.barh(plot_data.index, plot_data.values)
+        ax.set_xlabel("Number of resources")
+        ax.grid(axis="x", alpha=0.3)
+        fig.tight_layout()
+        show_chart(fig)
 
-# --------------------------------------------------
-# SESSION STATE
-# --------------------------------------------------
+    with right:
+        st.markdown("**Resource Type Mix by Department**")
+        type_by_dept = pd.crosstab(filtered["department"], filtered["resource_type"])
+        fig, ax = plt.subplots(figsize=(8, 5))
+        type_by_dept.plot(kind="bar", stacked=True, ax=ax)
+        ax.set_xlabel("Department")
+        ax.set_ylabel("Number of resources")
+        ax.tick_params(axis="x", rotation=35)
+        ax.legend(title="Resource type", bbox_to_anchor=(1.02, 1), loc="upper left")
+        fig.tight_layout()
+        show_chart(fig)
 
-if "user" not in st.session_state:
-    st.session_state.user = None
+    st.markdown("**Department Contribution Summary**")
+    display_dept = dept_summary.reset_index()
+    display_dept.columns = ["Department", "Resources Shared", "Contributors", "Subjects Covered"]
+    st.dataframe(display_dept, use_container_width=True, hide_index=True)
 
-# --------------------------------------------------
-# HELPER FUNCTION: GET RESOURCES
-# --------------------------------------------------
+    if not dept_summary.empty:
+        top_dept = dept_summary.index[0]
+        top_count = int(dept_summary.iloc[0]["resources_shared"])
+        st.info(
+            f"{top_dept} has the highest number of shared resources in the "
+            f"currently selected data ({top_count:,} resources)."
+        )
 
-def get_resources():
-    response = (
-        sb.table("resources")
-        .select("*")
-        .order("created_at", desc=True)
-        .execute()
+
+# ================= TAB 3: SUBJECT & SEMESTER ANALYTICS =================
+with tab3:
+    st.subheader("Subject & Semester Analytics")
+    st.write("Explore how the available study materials are distributed across subjects and semesters.")
+
+    left, right = st.columns(2)
+
+    with left:
+        st.markdown("**Top 10 Subjects by Resources Shared**")
+        subject_counts = filtered["subject"].value_counts().head(10).sort_values()
+        fig, ax = plt.subplots(figsize=(8, 5))
+        ax.barh(subject_counts.index, subject_counts.values)
+        ax.set_xlabel("Number of resources")
+        ax.grid(axis="x", alpha=0.3)
+        fig.tight_layout()
+        show_chart(fig)
+
+    with right:
+        st.markdown("**Resources by Semester**")
+        semester_counts = filtered["semester"].value_counts()
+        semester_counts = semester_counts.reindex(
+            sorted(semester_counts.index, key=lambda x: int(x.split()[-1]))
+        )
+        fig, ax = plt.subplots(figsize=(8, 5))
+        ax.bar(semester_counts.index, semester_counts.values)
+        ax.set_xlabel("Semester")
+        ax.set_ylabel("Number of resources")
+        ax.grid(axis="y", alpha=0.3)
+        fig.tight_layout()
+        show_chart(fig)
+
+    st.markdown("**Subject vs. Resource Type**")
+    top_subject_names = filtered["subject"].value_counts().head(12).index
+    heatmap_data = pd.crosstab(
+        filtered.loc[filtered["subject"].isin(top_subject_names), "subject"],
+        filtered.loc[filtered["subject"].isin(top_subject_names), "resource_type"]
     )
-    return response.data or []
+    if not heatmap_data.empty:
+        fig, ax = plt.subplots(figsize=(10, 6))
+        image = ax.imshow(heatmap_data.values, aspect="auto")
+        ax.set_xticks(np.arange(len(heatmap_data.columns)))
+        ax.set_xticklabels(heatmap_data.columns, rotation=30, ha="right")
+        ax.set_yticks(np.arange(len(heatmap_data.index)))
+        ax.set_yticklabels(heatmap_data.index)
+        ax.set_xlabel("Resource Type")
+        ax.set_ylabel("Subject")
+        fig.colorbar(image, ax=ax, label="Number of resources")
+        fig.tight_layout()
+        show_chart(fig)
 
-# --------------------------------------------------
-# LOGIN / REGISTRATION
-# --------------------------------------------------
-
-
-def authentication_page():
-
-    # Center the entire authentication section
-    left, center, right = st.columns([1, 1.15, 1])
-
-    with center:
-
-        # Add vertical spacing
-        st.write("")
-        st.write("")
-        st.write("")
-        
-        # Application heading
-        st.markdown(
-            """
-            <div style="text-align:center;">
-                <h1 style="
-                    color:#6B2D3A;
-                    font-size:45px;
-                    margin-bottom:0px;
-                ">
-                    ChristNotes
-                </h1>
-                <p style="
-                    color:#88766B;
-                    font-size:15px;
-                    margin-top:5px;
-                ">
-                    YOUR ACADEMIC RESOURCE HUB
-                </p>
-                <p style="
-                    color:#2E1F1B;
-                    font-size:14px;
-                    margin-top:25px;
-                    margin-bottom:25px;
-                ">
-                    Discover. Share. Learn Together.
-                </p>
-            </div>
-            """,
-            unsafe_allow_html=True
-        )
-
-        login_tab, register_tab = st.tabs(
-            ["Login", "Register"]
-        )
-
-        # ---------------- LOGIN ----------------
-
-        with login_tab:
-
-            st.markdown(
-                "<h3 style='text-align:center;'>Welcome back!</h3>",
-                unsafe_allow_html=True
-            )
-
-            email = st.text_input(
-                "University Email",
-                key="login_email",
-                placeholder="Enter your email"
-            )
-
-            password = st.text_input(
-                "Password",
-                type="password",
-                key="login_password",
-                placeholder="Enter your password"
-            )
-
-            if st.button("Sign In", use_container_width=True):
-
-                if not email or not password:
-                    st.error("Please enter your email and password.")
-
-                else:
-                    try:
-                        result = sb.auth.sign_in_with_password({
-                            "email": email,
-                            "password": password
-                        })
-
-                        st.session_state.user = result.user
-                        st.rerun()
-
-                    except Exception:
-                        st.error("Login failed. Check your credentials.")
-
-        # ---------------- REGISTER ----------------
-
-        with register_tab:
-
-            st.markdown(
-                "<h3 style='text-align:center;'>Create your account</h3>",
-                unsafe_allow_html=True
-            )
-
-            name = st.text_input(
-                "Full Name",
-                key="register_name",
-                placeholder="Enter your full name"
-            )
-
-            email = st.text_input(
-                "University Email",
-                key="register_email",
-                placeholder="Enter your university email"
-            )
-
-            password = st.text_input(
-                "Create Password",
-                type="password",
-                key="register_password",
-                placeholder="Minimum 6 characters"
-            )
-
-            if st.button("Create Account", use_container_width=True):
-
-                if not name.strip() or not email.strip() or not password:
-                    st.error("Please fill in all fields.")
-
-                elif len(password) < 6:
-                    st.error("Password must contain at least 6 characters.")
-
-                else:
-                    try:
-                        result = sb.auth.sign_up({
-                            "email": email.strip(),
-                            "password": password,
-                            "options": {
-                                "data": {
-                                    "full_name": name.strip()
-                                }
-                            }
-                        })
-
-                        if result.session:
-                            st.session_state.user = result.user
-                            st.success("Account created!")
-                            st.rerun()
-
-                        else:
-                            st.success(
-                                "Account created! Please verify your email."
-                            )
-
-                    except Exception as e:
-                        st.error(f"Registration failed: {e}")
-
-        st.markdown(
-            """
-            <p style="
-                text-align:center;
-                color:#88766B;
-                font-size:12px;
-                margin-top:35px;
-            ">
-                CHRISTNOTES · A COMMUNITY OF SHARED KNOWLEDGE
-            </p>
-            """,
-            unsafe_allow_html=True
-        )
+    st.markdown("**Semester-wise Subject Summary**")
+    semester_subject = (
+        filtered.groupby(["semester", "subject"])
+        .size()
+        .reset_index(name="Resources Shared")
+        .sort_values(["semester", "Resources Shared"], ascending=[True, False])
+    )
+    st.dataframe(semester_subject, use_container_width=True, hide_index=True)
 
 
+# ======================== TAB 4: TRENDS & INSIGHTS ========================
+with tab4:
+    st.subheader("Trends & Insights")
+    st.write("Identify patterns in resource-sharing activity over time.")
 
-# --------------------------------------------------
-# HOME PAGE
-# --------------------------------------------------
+    monthly_counts = filtered.groupby("month").size().sort_index()
+    monthly_df = monthly_counts.reset_index()
+    monthly_df.columns = ["month", "count"]
 
-def home_page():
-
-    st.title("Welcome to ChristNotes")
-    st.caption("Discover, share and learn together.")
-
-    resources = get_resources()
-    df = pd.DataFrame(resources)
-
-    # Calculate metrics safely
-    if not df.empty:
-        if "course" not in df.columns:
-            df["course"] = "Unknown"
-            
-        total_resources = len(df)
-        total_courses = df["course"].nunique()
-        total_subjects = df["subject"].nunique()
-        total_contributors = df["uploaded_by"].nunique()
+    if len(monthly_df) >= 2:
+        latest_count = int(monthly_df.iloc[-1]["count"])
+        previous_count = int(monthly_df.iloc[-2]["count"])
+        change = safe_change(latest_count, previous_count)
     else:
-        total_resources = total_courses = total_subjects = total_contributors = 0
+        latest_count = int(monthly_df.iloc[-1]["count"]) if len(monthly_df) else 0
+        previous_count = 0
+        change = None
 
-    # Expanded to 4 columns for the new Course metric
-    col1, col2, col3, col4 = st.columns(4)
-
-    col1.metric("Total Resources", total_resources)
-    col2.metric("Courses", total_courses)
-    col3.metric("Subjects", total_subjects)
-    col4.metric("Contributors", total_contributors)
-
-    st.divider()
-
-    st.subheader("Recently Uploaded")
-
-    if resources:
-        for resource in resources[:5]:
-            with st.container(border=True):
-                st.markdown(f"**{resource['title']}**")
-                st.write(resource["description"])
-                st.caption(
-                    f"Course: {resource.get('course', 'N/A')} | "
-                    f"Subject: {resource.get('subject', 'N/A')} | "
-                    f"{resource.get('semester', 'N/A')}"
-                )
-    else:
-        st.info("No resources uploaded yet. Be the first!")
-
-
-# --------------------------------------------------
-# UPLOAD PAGE
-# --------------------------------------------------
-import uuid # Make sure this is imported at the top of app.py
-
-# --------------------------------------------------
-# UPLOAD PAGE
-# --------------------------------------------------
-import uuid # Make sure this is imported somewhere at the top of app.py
-
-def upload_page():
-    st.title("Upload Notes")
-    st.caption("Share your academic resources with the community.")
-
-    with st.form("upload_form", clear_on_submit=True):
-        title = st.text_input("Document Title *")
-        description = st.text_area("Description")
-        
-        col1, col2, col3 = st.columns(3)
-        
-        # HERE IT IS: Course is now a free text field!
-        course = col1.text_input("Course *") 
-        subject = col2.text_input("Subject *")
-        semester = col3.selectbox("Semester *", [f"Semester {i}" for i in range(1, 9)])
-        
-        # File Validation
-        st.caption("Allowed types: PDF, DOCX, PPTX (Max size: 10MB)")
-        uploaded_file = st.file_uploader("Choose a file *", type=["pdf", "docx", "pptx"], label_visibility="collapsed")
-        
-        submit_button = st.form_submit_button("Upload Resource", use_container_width=True)
-
-    if submit_button:
-        # Check all mandatory fields including the new course text field
-        if not title or not course or not subject or not uploaded_file:
-            st.error("Please fill out all mandatory fields marked with *")
-            
-        # Check file size (10MB)
-        elif uploaded_file.size > 10 * 1024 * 1024:
-            st.error("File is too large! Please upload a file smaller than 10MB.")
-            
-        else:
-            # UX Polish: The loading spinner
-            with st.spinner("Uploading to cloud storage... please wait ☁️"):
-                try:
-                    user_id = st.session_state.user.id
-                    user_email = st.session_state.user.email
-                    
-                    file_ext = uploaded_file.name.split('.')[-1]
-                    unique_filename = f"{uuid.uuid4()}.{file_ext}"
-                    storage_path = f"{user_id}/{unique_filename}"
-                    
-                    file_bytes = uploaded_file.read()
-                    
-                    # Fixed to point to your exact "christ notes" bucket!
-                    sb.storage.from_("christnotes").upload(storage_path, file_bytes)
-                    
-                    record = {
-                        "title": title,
-                        "description": description,
-                        "course": course.upper(), # Capitalizes "mca" to "MCA" automatically!
-                        "subject": subject,
-                        "semester": semester,
-                        "file_name": uploaded_file.name,
-                        "storage_path": storage_path,
-                        "uploaded_by": user_id,
-                        "uploader_name": user_email.split('@')[0], 
-                    }
-                    
-                    sb.table("resources").insert(record).execute()
-                    
-                    # UX Polish: The success toast!
-                    st.toast("Resource uploaded successfully! 🎉", icon="✅")
-                    st.success(f"**{title}** has been added to ChristNotes!")
-                    
-                except Exception as e:
-                    st.error(f"An error occurred during upload: {e}")
-# --------------------------------------------------
-# EXPLORE NOTES PAGE
-# --------------------------------------------------
-
-def explore_page():
-
-    st.title("Explore Notes")
-    st.caption("Search and discover shared academic resources.")
-
-    resources = get_resources()
-
-    if not resources:
-        st.info("No documents available yet.")
-        return
-
-    df = pd.DataFrame(resources)
-    
-    # Safety check for older test uploads that might not have a course
-    if "course" not in df.columns:
-        df["course"] = "Unknown"
-
-    search = st.text_input(
-        "Search by document name or description"
+    a, b, c = st.columns(3)
+    a.metric("Resources in Latest Month", f"{latest_count:,}")
+    b.metric(
+        "Change vs Previous Month",
+        f"{change:+.1f}%" if change is not None else "Not available"
     )
+    exam_share = percentage(filtered["is_exam_period"].sum(), len(filtered))
+    c.metric("Exam-Period Share", f"{exam_share:.1f}%")
 
-    # Expanded to 3 columns for the new Course filter
-    col1, col2, col3 = st.columns(3)
+    left, right = st.columns(2)
 
-    # Get unique lists for dropdowns, removing empty values
-    courses = ["All Courses"] + sorted(
-        df["course"].dropna().astype(str).unique().tolist()
-    )
-    subjects = ["All Subjects"] + sorted(
-        df["subject"].dropna().astype(str).unique().tolist()
-    )
-    semesters = ["All Semesters"] + sorted(
-        df["semester"].dropna().astype(str).unique().tolist()
-    )
+    with left:
+        st.markdown("**Monthly Sharing Trend**")
+        fig, ax = plt.subplots(figsize=(8, 4))
+        ax.plot(monthly_counts.index, monthly_counts.values, marker="o")
+        ax.set_xlabel("Month")
+        ax.set_ylabel("Resources shared")
+        ax.tick_params(axis="x", rotation=60)
+        ax.grid(True, alpha=0.3)
+        fig.tight_layout()
+        show_chart(fig)
 
-    selected_course = col1.selectbox("Course", courses)
-    selected_subject = col2.selectbox("Subject", subjects)
-    selected_semester = col3.selectbox("Semester", semesters)
-
-    # Apply Search Filter
-    if search:
-        df = df[
-            df["title"].str.contains(search, case=False, na=False)
-            | df["description"].str.contains(search, case=False, na=False)
+    with right:
+        st.markdown("**Weekday vs Weekend Activity**")
+        day_order = [
+            "Monday", "Tuesday", "Wednesday", "Thursday",
+            "Friday", "Saturday", "Sunday"
         ]
+        day_counts = filtered["day_name"].value_counts().reindex(day_order, fill_value=0)
+        activity = pd.Series({
+            "Weekdays": day_counts.iloc[:5].sum(),
+            "Weekends": day_counts.iloc[5:].sum()
+        })
+        fig, ax = plt.subplots(figsize=(7, 4))
+        ax.bar(activity.index, activity.values)
+        ax.set_ylabel("Resources shared")
+        ax.grid(axis="y", alpha=0.3)
+        fig.tight_layout()
+        show_chart(fig)
 
-    # Apply Dropdown Filters
-    if selected_course != "All Courses":
-        df = df[df["course"] == selected_course]
-        
-    if selected_subject != "All Subjects":
-        df = df[df["subject"] == selected_subject]
+    st.markdown("**Automatically Generated Insights**")
+    insights = []
 
-    if selected_semester != "All Semesters":
-        df = df[df["semester"] == selected_semester]
+    if not filtered.empty:
+        top_dept = filtered["department"].value_counts().idxmax()
+        dept_pct = percentage(
+            int((filtered["department"] == top_dept).sum()), len(filtered)
+        )
+        insights.append(
+            f"{top_dept} contributes the largest share of resources in the current "
+            f"selection ({dept_pct:.1f}%)."
+        )
 
-    st.divider()
+        top_subject = filtered["subject"].value_counts().idxmax()
+        subject_count = int((filtered["subject"] == top_subject).sum())
+        insights.append(
+            f"{top_subject} is the most represented subject, with {subject_count} resources."
+        )
 
-    if df.empty:
-        st.warning("No matching documents found.")
-        return
+        top_type = filtered["resource_type"].value_counts().idxmax()
+        type_pct = percentage(
+            int((filtered["resource_type"] == top_type).sum()), len(filtered)
+        )
+        insights.append(
+            f"{top_type} is the most common resource type ({type_pct:.1f}% of the selection)."
+        )
 
-    for _, resource in df.iterrows():
-
-        with st.container(border=True):
-
-            st.subheader(resource["title"])
-            st.write(resource["description"])
-
-            # Updated to show Course alongside Subject and Semester
-            st.caption(
-                f"Course: {resource.get('course', 'N/A')} | "
-                f"Subject: {resource.get('subject', 'N/A')} | "
-                f"{resource.get('semester', 'N/A')} | "
-                f"File: {resource.get('file_name', 'N/A')}"
+        exam_count = int(filtered["is_exam_period"].sum())
+        normal_count = len(filtered) - exam_count
+        if exam_count > normal_count:
+            insights.append(
+                "More than half of the selected resources were shared during the "
+                "designated exam-period months (April, May and November)."
+            )
+        else:
+            insights.append(
+                "Most selected resources were shared outside the designated "
+                "exam-period months (April, May and November)."
             )
 
-            try:
-                file_data = sb.storage.from_(
-                    "christnotes"
-                ).download(resource["storage_path"])
-
-                st.download_button(
-                    label="Download Document",
-                    data=file_data,
-                    file_name=resource["file_name"],
-                    key=f"download_{resource['id']}"
-                )
-
-            except Exception as e:
-                st.error("Unable to download this document.")
-
-
-# --------------------------------------------------
-# ANALYTICS PAGE
-# --------------------------------------------------
-
-def analytics_page():
-
-    st.title("Analytics Dashboard")
-    st.caption("Insights into academic resource sharing.")
-
-    resources = get_resources()
-
-    if not resources:
-        st.info("Upload some resources to view analytics.")
-        return
-
-    df = pd.DataFrame(resources)
-    
-    if "course" not in df.columns:
-        df["course"] = "Unknown"
-
-    # --- DELTA METRICS LOGIC ---
-    df["created_at"] = pd.to_datetime(df["created_at"])
-    
-    now = pd.Timestamp.now(tz='UTC')
-    last_30 = now - pd.Timedelta(days=30)
-    last_60 = now - pd.Timedelta(days=60)
-    
-    current_uploads = df[df["created_at"] > last_30]
-    prev_uploads = df[(df["created_at"] <= last_30) & (df["created_at"] > last_60)]
-    
-    curr_total = len(current_uploads)
-    prev_total = len(prev_uploads)
-    
-    unique_contributors = current_uploads["uploaded_by"].nunique()
-    prev_contributors = prev_uploads["uploaded_by"].nunique()
-    
-    user_counts = df['uploaded_by'].value_counts()
-    mean_uploads = user_counts.mean() if not user_counts.empty else 0
-
-    col1, col2, col3 = st.columns(3)
-
-    col1.metric("Total Uploads (30d)", curr_total, delta=(curr_total - prev_total))
-    col2.metric("Active Contributors (30d)", unique_contributors, delta=(unique_contributors - prev_contributors))
-    col3.metric("Mean Docs / Student", f"{mean_uploads:.2f}")
-
-    st.divider()
-
-    # --- ROW 1: ORIGINAL GRAPHS (Bar Charts) ---
-    col_chart1, col_chart2 = st.columns(2)
-
-    # Chart 1: Popular Subjects
-    with col_chart1:
-        st.subheader("Popular Subjects")
-        subject_counts = df["subject"].value_counts().head(5)
-        
-        fig1, ax1 = plt.subplots(figsize=(5, 4))
-        subject_counts.plot(kind="bar", ax=ax1, color="#B98A84") 
-        ax1.set_ylabel("Number of Documents")
-        plt.xticks(rotation=45, ha='right')
-        
-        fig1.patch.set_alpha(0.0)
-        ax1.patch.set_alpha(0.0)
-        st.pyplot(fig1)
-        plt.close(fig1)
-
-    # Chart 2: Uploads by Semester
-    with col_chart2:
-        st.subheader("Uploads by Semester")
-        sem_counts = df["semester"].value_counts()
-        
-        fig2, ax2 = plt.subplots(figsize=(5, 4))
-        sem_counts.plot(kind="bar", ax=ax2, color="#C8A27E")
-        ax2.set_ylabel("Number of Documents")
-        plt.xticks(rotation=45, ha='right')
-        
-        fig2.patch.set_alpha(0.0)
-        ax2.patch.set_alpha(0.0)
-        st.pyplot(fig2)
-        plt.close(fig2)
-
-    st.divider()
-
-    # --- ROW 2: NEW GRAPHS (Donut & Line Charts) ---
-    col_chart3, col_chart4 = st.columns(2)
-
-    # Chart 3: Course Distribution (Donut Chart)
-    with col_chart3:
-        st.subheader("Course Distribution")
-        course_counts = df["course"].value_counts()
-        
-        fig3, ax3 = plt.subplots(figsize=(5, 4))
-        # Warm academia colors for the pie slices
-        theme_colors = ['#6B2D3A', '#B98A84', '#C8A27E', '#2E1F1B']
-        
-        # Create pie chart
-        wedges, texts, autotexts = ax3.pie(
-            course_counts, 
-            labels=course_counts.index, 
-            autopct='%1.1f%%', 
-            startangle=90, 
-            colors=theme_colors
+        busiest_month = filtered["month"].value_counts().idxmax()
+        busiest_count = int(filtered["month"].value_counts().max())
+        insights.append(
+            f"{busiest_month} is the busiest month in the current selection "
+            f"({busiest_count} resources)."
         )
-        
-        # Draw a circle in the center to turn the pie chart into a Donut chart
-        centre_circle = plt.Circle((0,0), 0.70, fc='#F3EBDD') # Matches your background color
-        fig3.gca().add_artist(centre_circle)
-        
-        # Make the text inside the donut readable
-        for autotext in autotexts:
-            autotext.set_color('white')
-            autotext.set_weight('bold')
 
-        ax3.axis('equal')  # Equal aspect ratio ensures that pie is drawn as a circle
-        fig3.patch.set_alpha(0.0)
-        st.pyplot(fig3)
-        plt.close(fig3)
+    for item in insights:
+        st.markdown(f"- {item}")
 
-    # Chart 4: Cumulative Uploads (Time-Series Line Chart)
-    with col_chart4:
-        st.subheader("Growth Over Time")
-        
-        # Sort data by date and calculate cumulative sum
-        df_time = df.sort_values("created_at")
-        df_time['cumulative'] = range(1, len(df_time) + 1)
-        
-        fig4, ax4 = plt.subplots(figsize=(5, 4))
-        
-        # Plot line chart with markers
-        ax4.plot(
-            df_time['created_at'].dt.date, 
-            df_time['cumulative'], 
-            color="#6B2D3A", 
-            marker='o', 
-            linestyle='-', 
-            linewidth=2
-        )
-        
-        ax4.set_ylabel("Total Resources Shared")
-        plt.xticks(rotation=45, ha='right')
-        
-        # Add a subtle grid for better readability
-        ax4.grid(True, axis='y', linestyle='--', alpha=0.5)
-        
-        fig4.patch.set_alpha(0.0)
-        ax4.patch.set_alpha(0.0)
-        st.pyplot(fig4)
-        plt.close(fig4)
-
-    st.divider()
-
-    # --- TOP CONTRIBUTORS TABLE ---
-    st.subheader("Top Contributors")
-    contributors = df["uploader_name"].value_counts().head(5)
-    
-    st.dataframe(
-        contributors.rename("Documents Uploaded"),
-        use_container_width=True
+    st.caption(
+        "Exam-period months are simulated assumptions for this project, not an "
+        "official CHRIST University academic calendar."
     )
 
-
-# --------------------------------------------------
-# MAIN APPLICATION
-# --------------------------------------------------
-
-def main():
-
-    if st.session_state.user is None:
-        authentication_page()
-        return
-
-    # Set up session state to remember the current page
-    if "current_page" not in st.session_state:
-        st.session_state.current_page = "Home"
-
-    st.sidebar.title("ChristNotes")
-    st.sidebar.caption("Academic Resource Hub")
-    
-    st.sidebar.write("") # Little bit of spacing
-    
-    # Navigation Buttons
-    if st.sidebar.button("Home", use_container_width=True):
-        st.session_state.current_page = "Home"
-        
-    if st.sidebar.button("Explore Notes", use_container_width=True):
-        st.session_state.current_page = "Explore Notes"
-        
-    if st.sidebar.button("Upload Notes", use_container_width=True):
-        st.session_state.current_page = "Upload Notes"
-        
-    if st.sidebar.button("Analytics", use_container_width=True):
-        st.session_state.current_page = "Analytics"
-
-    st.sidebar.divider()
-
-    # Injecting the CSS right above the box
-    st.sidebar.markdown(
-        """
-        <style>
-        /* Force Dusty Rose on the sidebar container */
-        [data-testid="stSidebar"] [data-testid="stVerticalBlockBorderWrapper"] {
-            background-color: #B98A84 !important;
-            border-color: #B98A84 !important;
-        }
-        /* Strip Streamlit's invisible background layers */
-        [data-testid="stSidebar"] [data-testid="stVerticalBlockBorderWrapper"] [data-testid="stVerticalBlock"] {
-            background-color: transparent !important;
-        }
-        </style>
-        """,
-        unsafe_allow_html=True
-    )
-
-    # The Container
-    with st.sidebar.container(border=True):
-        st.write("Logged in as:")
-        st.write(f"**{st.session_state.user.email}**")
-        
-        empty_space, button_col = st.columns([1.2, 1]) 
-        
-        with button_col:
-            if st.button("Logout", use_container_width=True):
-                sb.auth.sign_out()
-                st.session_state.user = None
-                st.rerun()
-
-    # Page Routing 
-    if st.session_state.current_page == "Home":
-        home_page()
-    elif st.session_state.current_page == "Explore Notes":
-        explore_page()
-    elif st.session_state.current_page == "Upload Notes":
-        upload_page()
-    elif st.session_state.current_page == "Analytics":
-        analytics_page()
-
-if __name__ == "__main__":
-    main()
+st.divider()
+st.caption(
+    "CHRISTNOTES is an academic demonstration dashboard. All records are synthetic "
+    "and do not represent actual CHRIST University student activity."
+)
